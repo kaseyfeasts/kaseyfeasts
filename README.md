@@ -80,6 +80,15 @@ To add an episode, edit the restaurant in the admin. On the food category for th
 | `assets/d3.min.js` | Draws the globe (no need to edit) |
 | `data/map-data.js`, `data/map-detail.js` | Outlines for the simple backup map (no need to edit) |
 
+## Hiding and closing places
+
+- **Hide from site** (restaurants and food items): the data stays in the admin, but it disappears from the whole site. A hidden restaurant also hides all of its food items. Use the **Hide / Show** button on each row in the admin, or the switch inside the form.
+- **Closed** (restaurants): the place shows as a white dot on the map, is crossed out with a CLOSED stamp on its page, and stays in its series crossed out. It and its food items are left out of the restaurant list and the Food Item Rankings unless a visitor sets **Show inactive** to Yes.
+
+## Restaurant pages
+
+The left side of each restaurant page is a small map of where it is (tap it to open Google Maps). Videos are the buttons on the right: one set per food category, plus **More videos** for anything about the restaurant itself (added under "Other videos" in the admin).
+
 ## Adding restaurants and food items
 
 Use the admin at `kaseyfeasts.com/admin/`. After signing in, choose New England, Hong Kong or Global. That choice filters everything you see, and you can switch at any time with the bubbles at the top.

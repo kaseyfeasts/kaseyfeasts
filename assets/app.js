@@ -155,10 +155,15 @@ function normSpot(s){ // also accepts the older one-category format
   return {...s, country:s.country||(ABBR[s.st]?"United States":""), ne:s.ne??!!ABBR[s.st], state, city:s.city||s.town||"",
     foods:s.cat?[{cat:s.cat,rating:s.rating,video:s.video||"",series:false,ep:null}]:[]};
 }
-const PLACES = (typeof SPOTS!=="undefined"?SPOTS:[]).map(normSpot).filter(s=>s&&s.id&&Number.isFinite(+s.lat)&&Number.isFinite(+s.lng));
+// Hidden restaurants and food items stay in the admin but never reach the site.
+const PLACES = (typeof SPOTS!=="undefined"?SPOTS:[]).filter(s=>s&&!s.hidden).map(normSpot).filter(s=>s&&s.id&&Number.isFinite(+s.lat)&&Number.isFinite(+s.lng));
 PLACES.forEach(s=>{s.lat=+s.lat;s.lng=+s.lng;s.foods=(s.foods||[]).filter(f=>f&&f.cat)});
 const PLACE_BY_ID = Object.fromEntries(PLACES.map(s=>[s.id,s]));
-const ALL_ITEMS = (typeof ITEMS!=="undefined"?ITEMS:[]).filter(i=>i&&PLACE_BY_ID[i.spot]);
+const ALL_ITEMS = (typeof ITEMS!=="undefined"?ITEMS:[]).filter(i=>i&&!i.hidden&&PLACE_BY_ID[i.spot]);
+// Closed restaurants: white dot, crossed out, and only in the list/rankings with "Show inactive".
+const isClosed = s => !!(s&&s.closed);
+const closedTag = s => isClosed(s)?' <span class="closed-tag">Closed</span>':"";
+const nameHTML = s => `<span class="${isClosed(s)?"strike":""}">${esc(s.name)}</span>`;
 const where = s => [s.city,s.state,s.country==="United States"?"":s.country].filter(Boolean).join(", ");
 const stateLabel = s => s.state||s.country||"";
 
@@ -177,7 +182,7 @@ const badge = cat => { const k=iconKey(cat); return `<span class="badge" style="
 // Every video for one food category: the main one plus any extra return-visit videos.
 const videosOf = f => [{video:f.video,ep:f.ep},...(f.more||[])].filter(v=>v.video||v.ep);
 const latestVideo = f => { const vs=videosOf(f).filter(v=>v.video); return vs.sort((a,b)=>(+b.ep||0)-(+a.ep||0))[0]; };
-const vlink = s => { for(const f of [...s.foods].sort((a,b)=>(+b.rating||0)-(+a.rating||0))){ const v=latestVideo(f); if(v) return v.video; } return IG; };
+const vlink = s => { for(const f of [...s.foods].sort((a,b)=>(+b.rating||0)-(+a.rating||0))){ const v=latestVideo(f); if(v) return v.video; } const o=(s.videos||[]).find(v=>v.video); return o?o.video:IG; };
 // The restaurant food category a ranked item belongs to ("Sandwich (Sub)" -> "Sandwiches").
 const foodForItem = (s,i) => s.foods.find(f=>f.cat===i.cat) || s.foods.find(f=>iconKey(f.cat)&&iconKey(f.cat)===iconKey(i.cat)) || (s.foods.length===1?s.foods[0]:null);
 const slugify = t => String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
@@ -225,7 +230,7 @@ const mapCats = new Set();  // empty = all food; tick one or more to filter
 const mkEls = {};
 PLACES.forEach(s=>{
   const c=document.createElementNS(NS,"circle");
-  c.setAttribute("class","mk");
+  c.setAttribute("class","mk"+(isClosed(s)?" closed":""));
   c.setAttribute("tabindex","0");c.setAttribute("role","button");c.setAttribute("aria-label",`${s.name}, ${where(s)}`);
   c.addEventListener("click",e=>{if(!moved){openPop(s);}});
   c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openPop(s)}});
@@ -235,7 +240,7 @@ PLACES.forEach(s=>{
 let mapScore = ""; // "" = all scores
 const foodsFor = s => s.foods.filter(f=>!mapCats.size||mapCats.has(f.cat));
 const showsCat = s => foodsFor(s).length>0 && (!mapScore || foodsFor(s).some(f=>stampOf(f.rating)===mapScore));
-const markerColor = s => "#161616"; // all map dots are black
+const markerColor = s => isClosed(s)?"#FFFFFF":"#161616"; // black dots; closed places are white
 
 let longitude=-38, latitude=22, zoom=1, popSpot=null, raf=0;
 const clampZoom = value => Math.max(0.4, Math.min(2000, value));
@@ -309,7 +314,7 @@ function startDetailed(){
     engine="detailed"; box.classList.add("is-detailed");
     for(const s of PLACES){
       const el=document.createElement("button");
-      el.type="button"; el.className="glmk"; el.setAttribute("aria-label",`${s.name}, ${where(s)}`);
+      el.type="button"; el.className="glmk"+(isClosed(s)?" closed":""); el.setAttribute("aria-label",`${s.name}, ${where(s)}${isClosed(s)?" (closed)":""}`);
       el.addEventListener("click",e=>{e.stopPropagation();openPop(s)});
       el.addEventListener("pointerenter",()=>hl(s.id,true));el.addEventListener("pointerleave",()=>hl(s.id,false));
       glMarkers[s.id]=new maplibregl.Marker({element:el}).setLngLat([s.lng,s.lat]).addTo(gl);
@@ -410,7 +415,7 @@ $("#mapCats").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;
 const foodLine = s => s.foods.map(f=>`<span class="fl"><span class="dot" style="background:${catColor(f.cat)}"></span>${esc(f.cat)} ${stampHTML(f.rating,true)}</span>`).join("");
 function openPop(s){
   popSpot=s; pauseSpin(30000); const p=$("#pop");
-  p.innerHTML=`<button class="x" aria-label="Close">×</button><h4>${esc(s.name)}</h4>
+  p.innerHTML=`<button class="x" aria-label="Close">×</button><h4>${nameHTML(s)}${closedTag(s)}</h4>
    <div class="meta">${esc(where(s))}</div>
    <div class="foods">${foodLine(s)}</div>
    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><a class="btn red sm" href="${esc(vlink(s))}" target="_blank" rel="noopener">▶ Watch review</a><a class="btn ghost sm" href="${P('/spot/'+s.id)}">Details</a></div>`;
@@ -433,11 +438,12 @@ let sideKey=null;
 function updateSide(){
   let inView=PLACES.filter(s=>showsCat(s)&&visible(s));
   inView.sort(mapCats.size?byRating(s=>Math.max(0,...foodsFor(s).map(f=>+f.rating||0))):(a,b)=>a.name.localeCompare(b.name));
+  inView.sort((a,b)=>isClosed(a)-isClosed(b));
   const key=region+":"+[...mapCats]+":"+mapScore+":"+inView.map(s=>s.id).join();
   if(key===sideKey)return; sideKey=key;
   const empty=isEmpty();
   $("#inViewCount").textContent=empty?"Places I've been":`${inView.length} ${inView.length===1?"spot":"spots"} in this area${mapCats.size?" · highest rated first":""}`;
-  $("#inView").innerHTML=inView.length?inView.map(s=>{const f=mapCats.size?[...foodsFor(s)].sort((a,b)=>(+b.rating||0)-(+a.rating||0))[0]:bestFood(s);return `<li><button data-id="${s.id}">${badge(f?f.cat:"")}<span><span class="nm">${esc(s.name)}</span><span class="tw">${esc(where(s))}</span>${f?stampHTML(f.rating,true):""}</span></button></li>`}).join("")
+  $("#inView").innerHTML=inView.length?inView.map(s=>{const f=mapCats.size?[...foodsFor(s)].sort((a,b)=>(+b.rating||0)-(+a.rating||0))[0]:bestFood(s);return `<li><button data-id="${s.id}">${badge(f?f.cat:"")}<span><span class="nm">${nameHTML(s)}${closedTag(s)}</span><span class="tw">${esc(where(s))}</span>${f?stampHTML(f.rating,true):""}</span></button></li>`}).join("")
    :(empty?`<li class="empty"><strong style="color:var(--text)">${esc(R().name)} reviews coming soon.</strong><br>I'm pinning every place I've been. Follow along on <a href="${IG}" target="_blank" rel="noopener">Instagram</a> or <a href="${P('/next')}">tell me where to go</a>.</li>`:`<li class="empty">No spots here yet. Zoom out, or <a href="${P('/next')}">tell me where to go</a>.</li>`);
 }
 $("#inView").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b){pauseSpin(15000);openPop(PLACE_BY_ID[b.dataset.id])}});
@@ -447,17 +453,32 @@ new ResizeObserver(()=>{ if(gl) gl.resize(); render(); }).observe(box);
 $("#mapSoon .x").onclick=()=>{$("#mapSoon").hidden=true;$("#mapHint").hidden=false};
 $("#mapSoon").addEventListener("pointerdown",e=>e.stopPropagation());
 
+/* ===================== "SHOW INACTIVE" SWITCHES ===================== */
+// No = closed restaurants (and their food items) are left out. Yes = they're added back.
+const SHOW_INACTIVE = {list:false, rank:false};
+const inactiveHTML = key => `<div class="seg" data-seg="${key}"><span class="ms-label">Show inactive</span><div class="segbtns" role="group" aria-label="Show inactive"><button type="button" data-v="no" aria-pressed="true">No</button><button type="button" data-v="yes" aria-pressed="false">Yes</button></div></div>`;
+function setInactive(key,on){
+  SHOW_INACTIVE[key]=on;
+  document.querySelectorAll(`.seg[data-seg="${key}"] button`).forEach(b=>b.setAttribute("aria-pressed",(b.dataset.v==="yes")===on));
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".seg button"); if(!b) return;
+  const key=b.closest(".seg").dataset.seg; setInactive(key,b.dataset.v==="yes");
+  if(key==="list"){ fillListFilters(); renderList(); } else { refreshRankFilters(); drawRank(); }
+});
+
 /* ===================== LIST (restaurants, checkbox filters) ===================== */
 const uniq = arr => [...new Set(arr.filter(Boolean))].sort((a,b)=>a.localeCompare(b));
 const STAMP_NAMES = () => RATING_STAMPS.map(x=>x[1]);
+const listBase = () => rSpots().filter(s=>SHOW_INACTIVE.list||!isClosed(s));
 function listFiltered(skip){ // restaurants matching every list filter except `skip`
-  const L=RF; return rSpots().filter(s=>
+  const L=RF; return listBase().filter(s=>
     (skip==="l_country"||!L.l_country.size||L.l_country.has(s.country))&&
     (skip==="l_state"||!L.l_state.size||L.l_state.has(s.state))&&
     (skip==="l_city"||!L.l_city.size||L.l_city.has(s.city)));
 }
 function fillListFilters(changed){
-  const list=rSpots();
+  const list=listBase();
   if(changed!=="l_country") msSet("l_country",uniq(list.map(s=>s.country)),"All countries");
   document.querySelector('.ms[data-ms="l_country"]').style.display=region==="global"?"":"none";
   const byC=list.filter(s=>!RF.l_country.size||RF.l_country.has(s.country));
@@ -486,12 +507,12 @@ function renderList(){
     return !RF.l_score.size||fs.some(f=>RF.l_score.has(stampOf(f.rating)));
   });
   r.sort(sort==="best"?byRating(s=>+(pickFood(s)||{}).rating):(a,b)=>a.name.localeCompare(b.name));
-  $("#fcount").textContent=`${r.length} of ${list.length} places`+(sort==="best"?" · highest rated first":"");
+  $("#fcount").textContent=`${r.length} of ${listBase().length} places`+(sort==="best"?" · highest rated first":"")+(SHOW_INACTIVE.list&&r.some(isClosed)?" · includes closed":"");
   rows.innerHTML=r.length?r.map(s=>rowHTML(s,null,pickFood(s))).join("")
    :`<p class="empty">Nothing matches those filters. Try removing one, or <a href="${P('/next')}">suggest a spot</a>.</p>`;
 }
 const rowHTML = (s,cat,pick) => { const f=pick||(cat?s.foods.find(f=>f.cat===cat):bestFood(s));
-  return `<a class="rowi" href="${P('/spot/'+s.id)}">${badge(f?f.cat:"")}<span><span class="nm">${esc(s.name)}</span><br><span class="tw">${esc(where(s))} · ${esc(s.foods.map(f=>f.cat).join(", "))}</span></span><span class="rowstamp">${f?stampHTML(f.rating,true):""}</span></a>`; };
+  return `<a class="rowi" href="${P('/spot/'+s.id)}">${badge(f?f.cat:"")}<span><span class="nm">${nameHTML(s)}${closedTag(s)}</span><br><span class="tw">${esc(where(s))} · ${esc(s.foods.map(f=>f.cat).join(", "))}</span></span><span class="rowstamp">${f?stampHTML(f.rating,true):""}</span></a>`; };
 ["fq","fsort"].forEach(id=>$("#"+id).addEventListener("input",renderList));
 function tab(which){
   $("#tabMap").setAttribute("aria-selected",which==="map");$("#tabList").setAttribute("aria-selected",which==="list");
@@ -524,7 +545,7 @@ function renderSeries(id){
     const drawEps=()=>{
       const mode=$("#epSort").value, ep=x=>+x.f.ep||0;
       const list=[...eps].sort(mode==="old"?(a,b)=>ep(a)-ep(b):mode==="best"?(a,b)=>(+b.f.rating||0)-(+a.f.rating||0)||ep(b)-ep(a):(a,b)=>ep(b)-ep(a));
-      $("#epList").innerHTML=list.map(({s,f})=>`<li><span class="epn">${f.ep?"Ep "+esc(f.ep):"Ep"}</span>${badge(f.cat)}<span class="ept"><a href="${P('/spot/'+s.id)}">${esc(s.name)}</a><small>${esc(where(s))} · ${esc(f.cat)}</small></span>${stampHTML(f.rating,true)}${f.video?`<a class="btn ghost sm" href="${esc(f.video)}" target="_blank" rel="noopener">▶ Watch</a>`:""}</li>`).join("");
+      $("#epList").innerHTML=list.map(({s,f})=>`<li><span class="epn">${f.ep?"Ep "+esc(f.ep):"Ep"}</span>${badge(f.cat)}<span class="ept"><a href="${P('/spot/'+s.id)}">${nameHTML(s)}</a>${closedTag(s)}<small>${esc(where(s))} · ${esc(f.cat)}</small></span>${stampHTML(f.rating,true)}${f.video?`<a class="btn ghost sm" href="${esc(f.video)}" target="_blank" rel="noopener">▶ Watch</a>`:""}</li>`).join("");
     };
     if(eps.length){ $("#epSort").addEventListener("input",drawEps); drawEps(); }
     document.title=`${one.name} · Kasey Feasts`; return;
@@ -576,11 +597,11 @@ function renderRankings(catSlug){
     el.innerHTML=`<h1 class="big">Food item rankings</h1>
       <p class="lede" id="rankLede"></p>
       <div class="rankfilters">${msHTML("cat","Food")}${msHTML("sub","Type")}${msHTML("country","Country")}${msHTML("state","State / area")}${msHTML("city","City / district")}${msHTML("score","Score")}
-        <label class="ms"><span class="ms-label">Show</span><select class="field" id="rtop"><option value="5">Top 5</option><option value="10">Top 10</option><option value="25">Top 25</option><option value="0" selected>All</option></select></label></div>
+        ${inactiveHTML("rank")}<label class="ms"><span class="ms-label">Show</span><select class="field" id="rtop"><option value="5">Top 5</option><option value="10">Top 10</option><option value="25">Top 25</option><option value="0" selected>All</option></select></label></div>
       <p class="count" id="rcount"></p><ol class="ranklist" id="rlist"></ol>`;
     $("#rtop").addEventListener("input",drawRank);
   }
-  if(el.dataset.region!==region){ el.dataset.region=region; Object.values(RF).forEach(s=>s.clear()); }
+  if(el.dataset.region!==region){ el.dataset.region=region; Object.values(RF).forEach(s=>s.clear()); setInactive("rank",false); }
   const cats=itemCats();
   if(catSlug!==undefined){ RF.cat.clear(); const c=cats.find(c=>slugify(c)===catSlug); if(c) RF.cat.add(c); }
   $("#rankLede").textContent=`Every ${R().name} item I've ranked, best first. Tick as many boxes as you like, for example ${R().rankExample}.`;
@@ -591,8 +612,9 @@ function onRankChange(key){
   msSummary(key); refreshRankFilters(key); drawRank();
 }
 // Every filter only lists what has been entered in the admin (no starter lists).
+const rankBase = () => rItems().filter(i=>SHOW_INACTIVE.rank||!isClosed(PLACE_BY_ID[i.spot]));
 function refreshRankFilters(changed){
-  const items=rItems(), spotOf=i=>PLACE_BY_ID[i.spot];
+  const items=rankBase(), spotOf=i=>PLACE_BY_ID[i.spot];
   if(changed!=="cat") msSet("cat",itemCats(),"All food");
   const byCat=items.filter(i=>!RF.cat.size||RF.cat.has(i.cat));
   if(changed!=="sub") msSet("sub",uniq(byCat.map(i=>i.sub)),"All types");
@@ -605,17 +627,17 @@ function refreshRankFilters(changed){
   if(changed!=="score") msSet("score",RATING_STAMPS.map(x=>x[1]),"All scores");
 }
 function drawRank(){
-  const top=+$("#rtop").value, all=rItems();
+  const top=+$("#rtop").value, all=rankBase();
   let r=all.filter(i=>{const s=PLACE_BY_ID[i.spot];
     return (!RF.cat.size||RF.cat.has(i.cat))&&(!RF.sub.size||RF.sub.has(i.sub))&&(!RF.country.size||RF.country.has(s.country))&&(!RF.state.size||RF.state.has(s.state))&&(!RF.city.size||RF.city.has(s.city))&&(!RF.score.size||RF.score.has(stampOf(i.rating)));});
   r.sort(byRating(i=>+i.rating));
   const shown=top?r.slice(0,top):r;
   $("#rcount").textContent=all.length?`${shown.length} of ${r.length} ${r.length===1?"item":"items"}`:"";
-  $("#rlist").innerHTML=!all.length?`<li class="soon-block"><h3>${esc(R().name)} rankings coming soon</h3><p>Glazed donuts, Italian subs, pepperoni slices: every item I rate will be ranked here, best first.</p><a class="btn red" href="${IG}" target="_blank" rel="noopener">Follow for updates</a></li>`
-    :shown.length?shown.map((i,n)=>{const s=PLACE_BY_ID[i.spot];const fd=foodForItem(s,i); const f=fd&&latestVideo(fd); return `<li class="rank">
+  $("#rlist").innerHTML=!rItems().length?`<li class="soon-block"><h3>${esc(R().name)} rankings coming soon</h3><p>Glazed donuts, Italian subs, pepperoni slices: every item I rate will be ranked here, best first.</p><a class="btn red" href="${IG}" target="_blank" rel="noopener">Follow for updates</a></li>`
+    :shown.length?shown.map((i,n)=>{const s=PLACE_BY_ID[i.spot]; return `<li class="rank${isClosed(s)?" is-closed":""}">
       <span class="rn">${n+1}</span>${badge(i.cat)}
-      <span class="ri"><span class="nm">${esc(i.name)}</span><span class="tw">${esc(i.sub?i.cat+" · "+i.sub:i.cat)}</span><a class="rr" href="${P('/spot/'+s.id)}">${esc(s.name)}</a><span class="tw">${esc(where(s))}</span></span>
-      <span class="ra">${stampHTML(i.rating)}<span class="rbtns">${s.address?`<button class="btn ghost sm" type="button" data-copy="${esc(s.address)}">Copy address</button>`:""}${f&&f.video?`<a class="btn ghost sm" href="${esc(f.video)}" target="_blank" rel="noopener">▶ Watch</a>`:""}</span></span></li>`}).join("")
+      <span class="ri"><span class="nm">${esc(i.name)}</span><span class="tw">${esc(i.sub?i.cat+" · "+i.sub:i.cat)}</span><span class="rr-line"><a class="rr" href="${P('/spot/'+s.id)}">${nameHTML(s)}</a>${closedTag(s)}</span><span class="tw">${esc(where(s))}</span></span>
+      <span class="ra">${stampHTML(i.rating)}<span class="rbtns">${s.address?`<button class="btn ghost sm" type="button" data-copy="${esc(s.address)}">Copy address</button>`:""}</span></span></li>`}).join("")
     :`<li class="empty">Nothing matches those filters yet. Try widening them.</li>`;
 }
 
@@ -624,24 +646,54 @@ const seriesName = id => (ALL_SERIES.find(x=>x.id===id)||{}).name;
 function renderSpot(id){
   const s=PLACE_BY_ID[id]; const el=$("#spotBody");
   if(!s){el.innerHTML=`<a class="back" href="${P('/')}">‹ Back to the map</a><p>That spot isn't on the map. <a href="${P('/')}">See all spots</a>.</p>`;return}
-  const near=rSpots().filter(x=>x.id!==s.id).map(x=>({x,d:Math.hypot(x.lat-s.lat,(x.lng-s.lng)*Math.cos(s.lat*Math.PI/180))})).sort((a,b)=>a.d-b.d).slice(0,3).map(o=>o.x);
+  const near=rSpots().filter(x=>x.id!==s.id&&!isClosed(x)).map(x=>({x,d:Math.hypot(x.lat-s.lat,(x.lng-s.lng)*Math.cos(s.lat*Math.PI/180))})).sort((a,b)=>a.d-b.d).slice(0,3).map(o=>o.x);
   const here=ALL_ITEMS.filter(i=>i.spot===s.id).sort(byRating(i=>+i.rating));
   const main=bestFood(s);
   el.innerHTML=`<a class="back" href="${P('/')}">‹ Back to the map</a>
-   <div class="spot-head">${badge(main?main.cat:"").replace('class="badge"','class="badge" style="width:64px;height:64px;border-radius:16px"')}<div><h1>${esc(s.name)}</h1><div class="tw">${esc(where(s))}</div></div></div>
+   <div class="spot-head">${badge(main?main.cat:"").replace('class="badge"','class="badge" style="width:64px;height:64px;border-radius:16px"')}<div><h1>${nameHTML(s)}</h1><div class="tw">${esc(where(s))}</div></div>${isClosed(s)?`<span class="closed-stamp" role="img" aria-label="Closed">CLOSED</span>`:""}</div>
    <div class="spot-grid">
-     <div class="vid"><div class="art">${main?art(main.cat,"#161616"):""}</div><div class="cap">My ${esc(s.name)} review${s.foods.reduce((n,f)=>n+videosOf(f).filter(v=>v.video).length,0)>1?"s":""}</div><a class="btn" href="${esc(vlink(s))}" target="_blank" rel="noopener">▶ Watch the latest review</a></div>
+     <a class="spotmap${isClosed(s)?" is-closed":""}" href="${mapsURL(s)}" target="_blank" rel="noopener" aria-label="Open ${esc(s.name)} in Google Maps"><div class="spotmap-canvas" id="spotMap"></div><span class="spotmap-cap">Open in Google Maps ↗</span></a>
      <div>
        <div class="foodcards">${s.foods.map(f=>{const sn=seriesName(f.series); const vids=videosOf(f).filter(v=>v.video).sort((a,b)=>(+a.ep||0)-(+b.ep||0)); const eps=vids.map(v=>v.ep).filter(Boolean);
          return `<div class="foodcard"><div class="fc-top">${badge(f.cat)}<div><h3>${esc(f.cat)}</h3>${sn?`<small>${eps.length?(eps.length>1?"Episodes "+eps.map(esc).join(" & ")+" of ":"Episode "+esc(eps[0])+" of "):"Part of "}<a href="${P('/series/'+f.series)}">${esc(sn)}</a></small>`:""}</div>${stampHTML(f.rating)}</div>
-         ${vids.length?`<div class="vidlist">${vids.map((v,k)=>`<a class="btn ${k===vids.length-1?"red":"ghost"} sm" href="${esc(v.video)}" target="_blank" rel="noopener">▶ ${vids.length>1?(v.ep?"Watch episode "+esc(v.ep):"Watch video "+(k+1)):"Watch the "+esc(f.cat.toLowerCase())+" review"}</a>`).join("")}</div>`:""}</div>`}).join("")}</div>
+         ${vids.length?`<div class="vidlist">${vids.map((v,k)=>`<a class="btn ${k===vids.length-1?"red":"ghost"} sm" href="${esc(v.video)}" target="_blank" rel="noopener">▶ ${vids.length>1?(v.ep?"Watch episode "+esc(v.ep):"Watch video "+(k+1)):"Watch the "+esc(f.cat.toLowerCase())+" review"}</a>`).join("")}</div>`:""}</div>`}).join("")}
+         ${(s.videos||[]).filter(v=>v.video).length?`<div class="foodcard othervids"><h3>More videos</h3><div class="vidlist">${s.videos.filter(v=>v.video).map((v,k,a)=>`<a class="btn ghost sm" href="${esc(v.video)}" target="_blank" rel="noopener">▶ ${v.label?esc(v.label):(a.length>1?"Watch video "+(k+1):"Watch video")}</a>`).join("")}</div></div>`:""}</div>
        ${here.length?`<h3 class="sub">What I've ranked here</h3><ol class="ranklist compact">${here.map(i=>`<li class="rank"><span class="ri"><span class="nm">${esc(i.name)}</span><span class="tw">${esc(i.sub?i.cat+" · "+i.sub:i.cat)}</span></span><span class="ra">${stampHTML(i.rating,true)}</span></li>`).join("")}</ol>`:""}
        ${s.address?`<h3 class="sub">Address</h3><p class="addr">${esc(s.address)}</p>`:""}
        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px">${addrButtons(s)||`<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name+" "+where(s))}" target="_blank" rel="noopener">Open in Maps</a>`}</div>
        ${near.length?`<h3 class="sub">Nearby on the map</h3><div class="rows">${near.map(x=>rowHTML(x)).join("")}</div>`:""}
      </div>
    </div>`;
-  document.title=`${s.name} · Kasey Feasts`;
+  document.title=`${s.name}${isClosed(s)?" (closed)":""} · Kasey Feasts`;
+  drawSpotMap(s);
+}
+const mapsURL = s => "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(s.address||(s.name+" "+where(s)));
+/* Small map of where the restaurant is (street map when it loads, simple map otherwise). */
+let spotGl=null, spotTok=0;
+function drawSpotMap(s){
+  const box=document.getElementById("spotMap"); if(!box) return;
+  const tok=++spotTok;
+  if(spotGl){ try{spotGl.remove()}catch(e){} spotGl=null; }
+  const pin=()=>{ const el=document.createElement("span"); el.className="glmk"+(isClosed(s)?" closed":""); return el; };
+  const simple=()=>{
+    if(tok!==spotTok) return;
+    if(spotGl){ try{spotGl.remove()}catch(e){} spotGl=null; }
+    const w=box.clientWidth||320, h=box.clientHeight||400;
+    const pr=d3.geoMercator().center([s.lng,s.lat]).scale(w/(0.5*Math.PI/180)).translate([w/2,h/2]);
+    const pa=d3.geoPath(pr), D=typeof DETAIL!=="undefined"?DETAIL:null;
+    const layer=(g,cls)=>g?`<path class="${cls}" d="${pa(g)||""}"/>`:"";
+    box.innerHTML=`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="${w}" height="${h}" class="globe-ocean"/>${layer(WORLD_LAND,"globe-land")}${D?layer(D.mask,"globe-mask")+layer(D.land,"globe-detail")+layer(D.counties,"map-county")+layer(D.states,"map-state")+layer(D.coast,"globe-coast"):""}</svg>`;
+    const m=pin(); m.style.position="absolute"; m.style.left="50%"; m.style.top="50%"; m.style.transform="translate(-50%,-50%)"; box.appendChild(m);
+  };
+  if(typeof MAP_STYLE==="undefined"||!MAP_STYLE||!window.maplibregl){ simple(); return; }
+  let ok=false;
+  try{
+    spotGl=new maplibregl.Map({container:box,style:MAP_STYLE,center:[s.lng,s.lat],zoom:14,interactive:false,attributionControl:{compact:true}});
+    new maplibregl.Marker({element:pin()}).setLngLat([s.lng,s.lat]).addTo(spotGl);
+    spotGl.on("load",()=>{ok=true;});
+    spotGl.on("error",()=>{ if(!ok) simple(); });
+    setTimeout(()=>{ if(!ok) simple(); },9000);
+  }catch(e){ simple(); }
 }
 
 /* ===================== ABOUT (one per region) ===================== */
@@ -668,7 +720,7 @@ function applyRegion(r){
   $("#mapSoonText").textContent=`Every place I review${r==="global"?"":" in "+cfg.name} will be pinned here with a link to the video. ${cfg.spin?"Watch the globe spin":"Look around"} while you wait.`;
   $(".side-h small").textContent=empty?"":"Updates as you move the map";
   $("#dirLede").textContent=empty?`The map is ready. The ${cfg.name} pins are coming soon, each linked to my review.`:"Drag the map to your area, then tap a dot to watch my review.";
-  $("#fq").value=""; $("#fsort").value="name"; ["l_country","l_state","l_city","l_cat","l_score"].forEach(k=>RF[k].clear()); fillMapCats(); fillListFilters(); renderList(); fillSeriesMenu(); renderAbout();
+  $("#fq").value=""; $("#fsort").value="name"; ["l_country","l_state","l_city","l_cat","l_score"].forEach(k=>RF[k].clear()); setInactive("list",false); fillMapCats(); fillListFilters(); renderList(); fillSeriesMenu(); renderAbout();
   closePop(); sideKey=null; idleUntil=0; setProjectionForRegion(); flyTo(cfg.view,true); setSpin(!!cfg.spin);
 }
 function route(){

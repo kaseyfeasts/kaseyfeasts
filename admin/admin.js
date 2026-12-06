@@ -214,9 +214,22 @@
         title = v.name;
         meta = `${esc(v.cat)}${v.sub ? ' · ' + esc(v.sub) : ''} · <span class="pill">${esc(ratingLabel(v.rating))}</span><br>${s ? esc(s.name) + ' · ' + esc(where(s)) : '<span class="warn">Restaurant missing</span>'}`;
       }
-      return `<div class="item"><div><strong>${esc(title)}</strong><small>${meta}</small></div>
-        <div><button data-edit="${i}">Edit</button><button class="delete" data-delete="${i}">Delete</button></div></div>`;
+      const spotOff = tab === 'items' && spotById(v.spot) && spotById(v.spot).hidden;
+      const tags = statusTags(v, spotOff ? '<span class="tag hid">Restaurant hidden</span>' : '') + (tab === 'items' && !v.hidden && spotById(v.spot) && spotById(v.spot).closed ? '<span class="tag cls">Restaurant closed</span>' : '');
+      return `<div class="item${v.hidden || spotOff ? ' is-hidden' : ''}"><div><strong>${esc(title)} ${tags}</strong><small>${meta}</small></div>
+        <div><button data-edit="${i}">Edit</button><button data-toggle="${i}">${v.hidden ? 'Show' : 'Hide'}</button><button class="delete" data-delete="${i}">Delete</button></div></div>`;
     }).join('') : `<div class="empty">Nothing here yet in ${esc(REGION_NAMES[region])}. Add your first ${tab === 'spots' ? 'restaurant' : 'food item'}!</div>`;
+  }
+
+  /* ---------- status (hidden / closed) ---------- */
+  const statusTags = (v, extra = '') => `${v.hidden ? '<span class="tag hid">Hidden</span>' : ''}${v.closed ? '<span class="tag cls">Closed</span>' : ''}${extra}`;
+  function statusBox(v, isSpot) {
+    return `<div class="statusbox">
+      <div class="checkrow"><input type="checkbox" id="f_hidden" ${v.hidden ? 'checked' : ''}><label for="f_hidden">Hide from site</label></div>
+      <small class="hint">Keeps the data here in the admin, but takes it off the site completely${isSpot ? ' (map, list, series and rankings, plus all of its food items)' : ' (rankings and the restaurant page)'}.</small>
+      ${isSpot ? `<div class="checkrow"><input type="checkbox" id="f_closed" ${v.closed ? 'checked' : ''}><label for="f_closed">Closed</label></div>
+      <small class="hint">Shows as a white dot on the map, crossed out with a CLOSED stamp on its page and in series. It and its food items only appear in the list and rankings when visitors turn on "Show inactive".</small>` : ''}
+    </div>`;
   }
 
   /* ---------- form helpers ---------- */
@@ -283,6 +296,13 @@
       <small class="hint">For a return visit in the same series, add its link and episode number here (as many as you need).</small>
       </fieldset>`;
   }
+  function spotVidRow(m = {}) {
+    return `<div class="morerow spotrow">
+      <div><label>Video link</label><input type="url" class="sv-link" value="${esc(m.video || '')}" placeholder="https://www.instagram.com/reel/..."></div>
+      <div><label>Button label (optional)</label><input type="text" class="sv-label" value="${esc(m.label || '')}" placeholder="e.g. Owner interview"></div>
+      <button type="button" class="mv-del" title="Remove this video" aria-label="Remove this video">×</button>
+    </div>`;
+  }
   function moreRow(n, m = {}) {
     return `<div class="morerow">
       <div><label>Another video link</label><input type="url" class="mv-link" value="${esc(m.video || '')}" placeholder="https://www.instagram.com/reel/..."></div>
@@ -302,6 +322,7 @@
       const foods = v.foods || [];
       $('fields').innerHTML =
         field('name', 'Restaurant name', v.name, 'text', true)
+        + statusBox(v, true)
         + selectField('country', 'Country', used.countries(), country, { required: true })
         + `<div class="checkrow necheck"><input type="checkbox" id="f_ne" ${ne ? 'checked' : ''}><label for="f_ne">New England <span class="hidden-tag">Hidden</span></label></div>
            <small class="hint">Ticked = this restaurant shows in the New England section of the site and admin.</small>`
@@ -309,12 +330,18 @@
         + field('address', 'Google Maps address', v.address || '', 'text', false, 'placeholder="123 Main St, Boston, MA 02110"')
         + field('pin', 'Map pin (latitude, longitude)', Number.isFinite(+v.lat) && v.lat !== undefined ? `${v.lat}, ${v.lng}` : '', 'text', true, 'placeholder="42.3601, -71.0589"')
         + `<small class="hint">In Google Maps, right-click the restaurant and click the numbers at the top to copy them, then paste here. <a href="#" id="findPin">Search Google Maps for this address ↗</a></small>`
-        + [1, 2, 3].map(n => foodBlock(n, foods[n - 1])).join('');
+        + [1, 2, 3].map(n => foodBlock(n, foods[n - 1])).join('')
+        + `<fieldset class="foodset"><legend>Other videos <span class="opt">(optional)</span></legend>
+            <small class="hint" style="margin-top:4px">Videos about the restaurant itself, not a food category or a series. They show on the restaurant page under "More videos".</small>
+            <div class="morevids" id="morespot">${(v.videos || []).map(m => spotVidRow(m)).join('')}</div>
+            <button type="button" class="addvid" data-addspotvid="1">＋ Add a video</button>
+          </fieldset>`;
     } else {
       const rs = spots.filter(inRegion).sort((a, b) => a.name.localeCompare(b.name));
       const cat = v.cat || '';
       $('fields').innerHTML =
         field('name', 'Item name', v.name, 'text', true, 'placeholder="e.g. Honey glazed"')
+        + statusBox(v, false)
         + ratingSelect('rating', 'Rating', v.rating, true)
         + selectField('icat', 'Food (category)', used.itemCats(), cat, { required: true, hint: 'For example Pizza or Donuts.' })
         + selectField('isub', 'Type (sub-category)', used.subs(cat), v.sub || '', { hint: 'For example NY Style Pizza. This is the "Type" filter on the Food Item Rankings page. Pick the food first to see its types.' })
@@ -351,6 +378,8 @@
     if (t.id === 'f_spot') showSpotAddr();
   });
   $('fields').addEventListener('click', e => {
+    const addS = e.target.closest('[data-addspotvid]');
+    if (addS) { const box = $('morespot'); box.insertAdjacentHTML('beforeend', spotVidRow()); box.lastElementChild.querySelector('.sv-link').focus(); return; }
     const add = e.target.closest('[data-addvid]');
     if (add) { const box = $('more' + add.dataset.addvid); box.insertAdjacentHTML('beforeend', moreRow(add.dataset.addvid)); box.lastElementChild.querySelector('.mv-link').focus(); return; }
     const del = e.target.closest('.mv-del');
@@ -413,8 +442,23 @@
     return {
       id: editing === null ? slug(name) : spots[editing].id,
       name, country, ne: $('f_ne').checked, state: readSel('state'), city: readSel('city'),
-      address: $('f_address').value.trim(), lat: pin.lat, lng: pin.lng, foods
+      address: $('f_address').value.trim(), lat: pin.lat, lng: pin.lng, foods,
+      ...spotExtras()
     };
+  }
+  function spotExtras() {
+    const videos = [];
+    for (const row of $('morespot').querySelectorAll('.spotrow')) {
+      const video = row.querySelector('.sv-link').value.trim(), label = row.querySelector('.sv-label').value.trim();
+      if (!video && !label) continue;
+      if (!video) throw Error(`Add the link for the "${label}" video, or remove that row.`);
+      videos.push(label ? { video, label } : { video });
+    }
+    const out = {};
+    if (videos.length) out.videos = videos;
+    if ($('f_hidden').checked) out.hidden = true;
+    if ($('f_closed').checked) out.closed = true;
+    return out;
   }
   function buildItem() {
     const name = $('f_name').value.trim();
@@ -424,7 +468,8 @@
     const s = spotById(spot);
     return {
       id: editing === null ? slug(name + '-' + (s ? s.name : spot)) : items[editing].id,
-      name, rating: +$('f_rating').value, cat, sub: readSel('isub'), spot
+      name, rating: +$('f_rating').value, cat, sub: readSel('isub'), spot,
+      ...($('f_hidden').checked ? { hidden: true } : {})
     };
   }
   $('form').addEventListener('submit', async e => {
@@ -460,6 +505,15 @@
     const b = e.target.closest('button');
     if (!b) return;
     if (b.dataset.edit !== undefined) openEditor(Number(b.dataset.edit));
+    if (b.dataset.toggle !== undefined) {
+      const arr = tab === 'spots' ? spots : items;
+      const i = Number(b.dataset.toggle), old = arr[i];
+      const next = { ...old };
+      if (old.hidden) delete next.hidden; else next.hidden = true;
+      arr[i] = next; b.disabled = true;
+      try { await publish(); note(`${old.name} is now ${next.hidden ? 'hidden from' : 'showing on'} the site.`); render(); }
+      catch (err) { arr[i] = old; note(err.message, true); b.disabled = false; }
+    }
     if (b.dataset.delete !== undefined) {
       const i = Number(b.dataset.delete);
       const arr = tab === 'spots' ? spots : items;
