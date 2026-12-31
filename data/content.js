@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "monica-s-mercato-salumeria",
+    "name": "Monica's Mercato & Salumeria",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "130 Salem St, Boston, MA 02113",
+    "lat": 42.36526150322604,
+    "lng": -71.05556283519236,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 95,
+        "video": "https://www.instagram.com/p/DFvTa1lRrgA/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "bambolina",
     "name": "Bambolina",
     "country": "United States",
