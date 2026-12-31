@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "special-italian-new-deal-fruit",
+    "name": "Special Italian",
+    "rating": 95,
+    "cat": "Sandwich (Sub)",
+    "sub": "Italian Cold Cut",
+    "spot": "new-deal-fruit"
+  },
+  {
     "id": "mambo-italiano-new-deal-fruit",
     "name": "Mambo Italiano",
     "rating": 100,
