@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "michael-s-deli",
+    "name": "Michael's Deli",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Brookline",
+    "address": "256 Harvard St, Brookline, MA 02446",
+    "lat": 42.34175806413198,
+    "lng": -71.12118934584373,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 92.5,
+        "video": "https://www.instagram.com/p/DHlU5eJJc3x/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "parziale-s-bakery",
     "name": "Parziale's Bakery",
     "country": "United States",
