@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "florentine-parziale-s-bakery",
+    "name": "Florentine",
+    "rating": 100,
+    "cat": "Cookie",
+    "sub": "Florentine",
+    "spot": "parziale-s-bakery"
+  },
+  {
     "id": "special-italian-new-deal-fruit",
     "name": "Special Italian",
     "rating": 95,
