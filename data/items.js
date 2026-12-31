@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "italian-sub-monica-s-mercato-salumeria",
+    "name": "Italian Sub",
+    "rating": 95,
+    "cat": "Sandwich (Sub)",
+    "sub": "Italian Cold Cut",
+    "spot": "monica-s-mercato-salumeria"
+  },
+  {
     "id": "bbq-steak-tip-monica-s-mercato-salumeria",
     "name": "BBQ Steak Tip",
     "rating": 97.5,
