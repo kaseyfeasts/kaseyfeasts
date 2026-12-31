@@ -671,6 +671,20 @@ const SPOTS = [
         "video": "https://www.instagram.com/reels/Ddlr6OMscJr/",
         "series": "best-sandwiches",
         "ep": 21
+      },
+      {
+        "cat": "Cafe",
+        "rating": 97.5,
+        "video": "https://www.instagram.com/p/DFVyqzExnz7/",
+        "series": "",
+        "ep": null
+      },
+      {
+        "cat": "Italian",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/Dayf9_5RUWi/",
+        "series": "",
+        "ep": null
       }
     ]
   },
