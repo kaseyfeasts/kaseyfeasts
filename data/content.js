@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "fuddruckers",
+    "name": "Fuddruckers",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Reading",
+    "address": "50 Walkers Brook Dr, Reading, MA 01867",
+    "lat": 42.520616914222195,
+    "lng": -71.09000679001079,
+    "foods": [
+      {
+        "cat": "Burgers",
+        "rating": 92.5,
+        "video": "https://www.instagram.com/p/DGyIpJzxmZa/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "tora-ramen",
     "name": "Tora Ramen",
     "country": "United States",
