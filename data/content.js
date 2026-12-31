@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "levain-bakery",
+    "name": "Levain Bakery",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "180 Newbury St, Boston, MA 02116",
+    "lat": 42.350618067416825,
+    "lng": -71.07930501885367,
+    "foods": [
+      {
+        "cat": "Bakery",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DGD5N4OxlyA/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "shawsheen-luncheonette",
     "name": "Shawsheen Luncheonette",
     "country": "United States",
