@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "branzino-gusto-italian-cafe",
+    "name": "Branzino",
+    "rating": 85,
+    "cat": "NA",
+    "sub": "NA",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "tuscan-pork-shank-gusto-italian-cafe",
     "name": "Tuscan Pork Shank",
     "rating": 90,
