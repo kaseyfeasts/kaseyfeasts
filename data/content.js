@@ -1,6 +1,39 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "quattro",
+    "name": "Quattro",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "264 Hanover St, Boston, MA 02113",
+    "lat": 42.363905281908806,
+    "lng": -71.05488554768796,
+    "foods": [
+      {
+        "cat": "Pizza",
+        "rating": 80,
+        "video": "",
+        "series": "",
+        "ep": null
+      },
+      {
+        "cat": "Italian",
+        "rating": 75,
+        "video": "",
+        "series": "",
+        "ep": null
+      }
+    ],
+    "videos": [
+      {
+        "video": "https://www.instagram.com/p/DGdpKUAx6GR/",
+        "label": "First Visit"
+      }
+    ]
+  },
+  {
     "id": "mariel",
     "name": "Mariel",
     "country": "United States",
