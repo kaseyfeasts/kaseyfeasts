@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "cannoli-parziale-s-bakery",
+    "name": "Cannoli",
+    "rating": 97.5,
+    "cat": "Pastry",
+    "sub": "Cannoli",
+    "spot": "parziale-s-bakery"
+  },
+  {
     "id": "tiramisu-parziale-s-bakery",
     "name": "Tiramisu",
     "rating": 100,
