@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "maple-latte-the-boro-baking-co",
+    "name": "Maple Latte",
+    "rating": 77.5,
+    "cat": "Cold Beverage",
+    "sub": "Cold Coffee",
+    "spot": "the-boro-baking-co"
+  },
+  {
     "id": "strawberry-rhubarb-poptart-the-boro-baking-co",
     "name": "Strawberry Rhubarb Poptart",
     "rating": 82.5,
