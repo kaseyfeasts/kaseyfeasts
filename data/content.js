@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "mariel",
+    "name": "Mariel",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "10 Post Office Square, Boston, MA 02109",
+    "lat": 42.35735799070019,
+    "lng": -71.05593607652297,
+    "foods": [
+      {
+        "cat": "Cuban",
+        "rating": 90,
+        "video": "https://www.instagram.com/p/DF-wLkhxJBP/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "the-capital-burger",
     "name": "The Capital Burger",
     "country": "United States",
