@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "pollo-al-mattone-gusto-italian-cafe",
+    "name": "Pollo Al Mattone",
+    "rating": 90,
+    "cat": "NA",
+    "sub": "NA",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "butter-croissant-gusto-italian-cafe",
     "name": "Butter Croissant",
     "rating": 92.5,
