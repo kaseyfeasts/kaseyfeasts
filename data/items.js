@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "strawberry-rhubarb-poptart-the-boro-baking-co",
+    "name": "Strawberry Rhubarb Poptart",
+    "rating": 82.5,
+    "cat": "Pastry",
+    "sub": "Other",
+    "spot": "the-boro-baking-co"
+  },
+  {
     "id": "boston-cream-brioche-roll-the-boro-baking-co",
     "name": "Boston Cream Brioche Roll",
     "rating": 95,
