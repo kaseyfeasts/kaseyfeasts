@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "bolognese-gusto-italian-cafe",
+    "name": "Bolognese",
+    "rating": 95,
+    "cat": "Pasta Dish",
+    "sub": "Bolognese",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "berry-croissant-gusto-italian-cafe",
     "name": "Berry Croissant",
     "rating": 97.5,
