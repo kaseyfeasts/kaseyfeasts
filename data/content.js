@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "bambolina",
+    "name": "Bambolina",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Salem",
+    "address": "288 Derby St, Salem, MA 01970",
+    "lat": 42.52043722977719,
+    "lng": -70.89165883418588,
+    "foods": [
+      {
+        "cat": "Pizza",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DF3BM8uROth/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "fuddruckers",
     "name": "Fuddruckers",
     "country": "United States",
