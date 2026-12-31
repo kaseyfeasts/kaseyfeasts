@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "parziale-s-bakery",
+    "name": "Parziale's Bakery",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "80 Prince St, Boston, MA 02113",
+    "lat": 42.36549296811258,
+    "lng": -71.05579456125454,
+    "foods": [
+      {
+        "cat": "Bakery",
+        "rating": 95,
+        "video": "https://www.instagram.com/p/DHBbJlFRapC/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "new-deal-fruit",
     "name": "New Deal Fruit",
     "country": "United States",
