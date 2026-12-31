@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "pizza-parziale-s-bakery",
+    "name": "Pizza",
+    "rating": 62.5,
+    "cat": "Pizza",
+    "sub": "Sicilian Style Pizza",
+    "spot": "parziale-s-bakery"
+  },
+  {
     "id": "shortbread-chocolate-chip-parziale-s-bakery",
     "name": "Shortbread Chocolate Chip",
     "rating": 70,
