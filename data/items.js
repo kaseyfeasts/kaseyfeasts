@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "soppressata-pizza-quattro",
+    "name": "Soppressata Pizza",
+    "rating": 80,
+    "cat": "Pizza",
+    "sub": "Neapolitan Pizza",
+    "spot": "quattro"
+  },
+  {
     "id": "spicy-vodka-chicken-monica-s-mercato-salumeria",
     "name": "Spicy Vodka Chicken",
     "rating": 92.5,
