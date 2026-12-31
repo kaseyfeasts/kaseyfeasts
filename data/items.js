@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "sicilian-salami-by-the-slice-gusto-italian-cafe",
+    "name": "Sicilian Salami (By the Slice)",
+    "rating": 77.5,
+    "cat": "Pizza",
+    "sub": "Sicilian Style Pizza",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "strawberry-bigne-gusto-italian-cafe",
     "name": "Strawberry Bignè",
     "rating": 75,
