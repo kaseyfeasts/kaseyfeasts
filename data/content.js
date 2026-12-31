@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "shawsheen-luncheonette",
+    "name": "Shawsheen Luncheonette",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Andover",
+    "address": "3 Lowell St, Andover, MA 01810",
+    "lat": 42.67222197480382,
+    "lng": -71.15127707931418,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DFsulEFR1xj/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "the-okipoke",
     "name": "The Okipoke",
     "country": "United States",
