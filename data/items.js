@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "spicy-vodka-chicken-monica-s-mercato-salumeria",
+    "name": "Spicy Vodka Chicken",
+    "rating": 92.5,
+    "cat": "Sandwich (Sub)",
+    "sub": "Chicken Cutlet",
+    "spot": "monica-s-mercato-salumeria"
+  },
+  {
     "id": "italian-sub-monica-s-mercato-salumeria",
     "name": "Italian Sub",
     "rating": 95,
