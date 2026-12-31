@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "butter-croissant-gusto-italian-cafe",
+    "name": "Butter Croissant",
+    "rating": 92.5,
+    "cat": "Pastry",
+    "sub": "Croissant",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "bolognese-gusto-italian-cafe",
     "name": "Bolognese",
     "rating": 95,
