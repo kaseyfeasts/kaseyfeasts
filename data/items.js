@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "pistachio-croissant-gusto-italian-cafe",
+    "name": "Pistachio Croissant",
+    "rating": 97.5,
+    "cat": "Pastry",
+    "sub": "Croissant",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "pistachio-cake-w-raspberries-gusto-italian-cafe",
     "name": "Pistachio Cake w/ Raspberries",
     "rating": 100,
