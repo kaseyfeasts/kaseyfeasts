@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "the-okipoke",
+    "name": "The Okipoke",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Lynnfield",
+    "address": "1205 Market St, Lynnfield, MA 01940",
+    "lat": 42.52597939618565,
+    "lng": -71.03322964795873,
+    "foods": [
+      {
+        "cat": "Poke Bowl",
+        "rating": 75,
+        "video": "https://www.instagram.com/p/DFqJRMSgUIQ/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "benedetti-s-deli",
     "name": "Benedetti's Deli",
     "country": "United States",
