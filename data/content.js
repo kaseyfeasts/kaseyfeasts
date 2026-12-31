@@ -17,6 +17,13 @@ const SPOTS = [
         "video": "https://www.instagram.com/p/DHBbJlFRapC/",
         "series": "",
         "ep": null
+      },
+      {
+        "cat": "Pizza",
+        "rating": 62.5,
+        "video": "",
+        "series": "",
+        "ep": null
       }
     ]
   },
