@@ -16,13 +16,13 @@ const SPOTS = [
         "rating": 80,
         "video": "https://www.instagram.com/p/DF5mh8fxxym/",
         "series": "",
-        "ep": null
-      }
-    ],
-    "videos": [
-      {
-        "video": "https://www.instagram.com/p/DQmjDbaEXH0/",
-        "label": "Second Visit"
+        "ep": null,
+        "more": [
+          {
+            "video": "https://www.instagram.com/p/DQmjDbaEXH0/",
+            "ep": null
+          }
+        ]
       }
     ]
   },
