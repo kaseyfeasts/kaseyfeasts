@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "strawberry-bigne-gusto-italian-cafe",
+    "name": "Strawberry Bignè",
+    "rating": 75,
+    "cat": "Pastry",
+    "sub": "Bignè",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "gusto-arancini-gusto-italian-cafe",
     "name": "Gusto Arancini",
     "rating": 75,
