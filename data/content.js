@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "benedetti-s-deli",
+    "name": "Benedetti's Deli",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Haverhill",
+    "address": "350 Washington St, Haverhill, MA 01832",
+    "lat": 42.77092266075102,
+    "lng": -71.09258647928144,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DFL8nf2xCXR/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "hokkaido-ramen-santouka",
     "name": "Hokkaido Ramen Santouka",
     "country": "United States",
