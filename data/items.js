@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "corned-beef-rachel-michael-s-deli",
+    "name": "Corned Beef Rachel",
+    "rating": 92.5,
+    "cat": "Sandwich",
+    "sub": "Corned Beef",
+    "spot": "michael-s-deli"
+  },
+  {
     "id": "sicilian-salami-by-the-slice-gusto-italian-cafe",
     "name": "Sicilian Salami (By the Slice)",
     "rating": 77.5,
