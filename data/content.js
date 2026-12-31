@@ -1,6 +1,33 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "tora-ramen",
+    "name": "Tora Ramen",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "99 Harrison Ave, Boston, MA 02111",
+    "lat": 42.351166180569145,
+    "lng": -71.06168044584363,
+    "foods": [
+      {
+        "cat": "Ramen",
+        "rating": 90,
+        "video": "",
+        "series": "",
+        "ep": null
+      },
+      {
+        "cat": "Japanese",
+        "rating": 90,
+        "video": "https://www.instagram.com/p/DFx4Mm4RX3c/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "sunny-girl",
     "name": "Sunny Girl",
     "country": "United States",
