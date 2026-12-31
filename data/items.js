@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "sunny-girl-sunny-girl",
+    "name": "Sunny Girl",
+    "rating": 100,
+    "cat": "Sandwich (Breakfast)",
+    "sub": "Meat Egg Cheese",
+    "spot": "sunny-girl"
+  },
+  {
     "id": "corned-beef-rachel-michael-s-deli",
     "name": "Corned Beef Rachel",
     "rating": 92.5,
