@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "boston-cream-brioche-roll-the-boro-baking-co",
+    "name": "Boston Cream Brioche Roll",
+    "rating": 95,
+    "cat": "Pastry",
+    "sub": "Other",
+    "spot": "the-boro-baking-co"
+  },
+  {
     "id": "sunny-girl-sunny-girl",
     "name": "Sunny Girl",
     "rating": 100,
