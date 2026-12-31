@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "2-3-pound-cheesburger-fuddruckers",
+    "name": "2/3 Pound Cheesburger",
+    "rating": 92.5,
+    "cat": "Burger",
+    "sub": "Standard Burger",
+    "spot": "fuddruckers"
+  },
+  {
     "id": "triple-berry-muffin-the-boro-baking-co",
     "name": "Triple Berry Muffin",
     "rating": 75,
