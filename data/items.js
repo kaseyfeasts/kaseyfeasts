@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "garganelli-ragu-bianco-gusto-italian-cafe",
+    "name": "Garganelli Ragu Bianco",
+    "rating": 80,
+    "cat": "Pasta Dish",
+    "sub": "Ragu",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "mediterranean-octopus-gusto-italian-cafe",
     "name": "Mediterranean Octopus",
     "rating": 80,
