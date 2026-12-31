@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "tiramisu-parziale-s-bakery",
+    "name": "Tiramisu",
+    "rating": 100,
+    "cat": "Layered Dessert",
+    "sub": "Tiramisu",
+    "spot": "parziale-s-bakery"
+  },
+  {
     "id": "florentine-parziale-s-bakery",
     "name": "Florentine",
     "rating": 100,
