@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "shortbread-chocolate-chip-parziale-s-bakery",
+    "name": "Shortbread Chocolate Chip",
+    "rating": 70,
+    "cat": "Cookie",
+    "sub": "Shortbread",
+    "spot": "parziale-s-bakery"
+  },
+  {
     "id": "blueberry-strudel-parziale-s-bakery",
     "name": "Blueberry Strudel",
     "rating": 90,
