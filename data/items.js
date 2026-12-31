@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "triple-berry-muffin-the-boro-baking-co",
+    "name": "Triple Berry Muffin",
+    "rating": 75,
+    "cat": "Muffin",
+    "sub": "Muffin (Standard)",
+    "spot": "the-boro-baking-co"
+  },
+  {
     "id": "maple-latte-the-boro-baking-co",
     "name": "Maple Latte",
     "rating": 77.5,
