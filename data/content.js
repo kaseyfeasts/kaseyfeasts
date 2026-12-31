@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "billy-s-sub-shop",
+    "name": "Billy's Sub Shop",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "57 Berkeley St, Boston, MA 02116",
+    "lat": 42.3468508321018,
+    "lng": -71.07051830351385,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 67.5,
+        "video": "https://www.instagram.com/p/DFa5G-xxJJi/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "monica-s-mercato-salumeria",
     "name": "Monica's Mercato & Salumeria",
     "country": "United States",
