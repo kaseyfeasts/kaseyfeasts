@@ -831,6 +831,13 @@ const SPOTS = [
             "ep": 19
           }
         ]
+      },
+      {
+        "cat": "Cafe",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/DE3UGKxRa3C/",
+        "series": "",
+        "ep": null
       }
     ]
   },
