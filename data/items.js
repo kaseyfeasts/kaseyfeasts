@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "blueberry-strudel-parziale-s-bakery",
+    "name": "Blueberry Strudel",
+    "rating": 90,
+    "cat": "Pastry",
+    "sub": "Strudel",
+    "spot": "parziale-s-bakery"
+  },
+  {
     "id": "walnut-raspberry-rugelach-parziale-s-bakery",
     "name": "Walnut Raspberry Rugelach",
     "rating": 90,
