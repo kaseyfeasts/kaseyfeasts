@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "bbq-steak-tip-monica-s-mercato-salumeria",
+    "name": "BBQ Steak Tip",
+    "rating": 97.5,
+    "cat": "Sandwich (Sub)",
+    "sub": "Steak Tip",
+    "spot": "monica-s-mercato-salumeria"
+  },
+  {
     "id": "2-3-pound-cheesburger-fuddruckers",
     "name": "2/3 Pound Cheesburger",
     "rating": 92.5,
