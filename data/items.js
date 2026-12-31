@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "walnut-raspberry-rugelach-parziale-s-bakery",
+    "name": "Walnut Raspberry Rugelach",
+    "rating": 90,
+    "cat": "Pastry",
+    "sub": "Rugelach",
+    "spot": "parziale-s-bakery"
+  },
+  {
     "id": "cannoli-parziale-s-bakery",
     "name": "Cannoli",
     "rating": 97.5,
