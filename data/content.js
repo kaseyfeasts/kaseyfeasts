@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "new-deal-fruit",
+    "name": "New Deal Fruit",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Revere",
+    "address": "920 Broadway, Revere, MA 02151",
+    "lat": 42.42018216526321,
+    "lng": -71.00580111349156,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 97.5,
+        "video": "https://www.instagram.com/p/DGlQnGuR7Zv/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "frosty-s-donuts",
     "name": "Frosty's Donuts",
     "country": "United States",
