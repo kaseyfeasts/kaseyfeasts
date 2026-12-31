@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "sunny-girl",
+    "name": "Sunny Girl",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "252 Commercial St, Boston, MA 02109",
+    "lat": 42.36415751720278,
+    "lng": -71.05136700351315,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 100,
+        "video": "https://www.instagram.com/p/DF8K0lvR_Kw/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "michael-s-deli",
     "name": "Michael's Deli",
     "country": "United States",
