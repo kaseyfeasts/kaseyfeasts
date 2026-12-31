@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "gusto-arancini-gusto-italian-cafe",
+    "name": "Gusto Arancini",
+    "rating": 75,
+    "cat": "NA",
+    "sub": "NA",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "garganelli-ragu-bianco-gusto-italian-cafe",
     "name": "Garganelli Ragu Bianco",
     "rating": 80,
