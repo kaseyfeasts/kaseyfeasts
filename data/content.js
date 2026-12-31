@@ -1,6 +1,39 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "the-capital-burger",
+    "name": "The Capital Burger",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "159 Newbury St, Boston, MA 02116",
+    "lat": 42.351104110795134,
+    "lng": -71.07859631885353,
+    "foods": [
+      {
+        "cat": "Burgers",
+        "rating": 80,
+        "video": "",
+        "series": "",
+        "ep": null
+      },
+      {
+        "cat": "American",
+        "rating": 75,
+        "video": "",
+        "series": "",
+        "ep": null
+      }
+    ],
+    "videos": [
+      {
+        "video": "https://www.instagram.com/p/DGgOeSpxaNr/",
+        "label": "First Visit"
+      }
+    ]
+  },
+  {
     "id": "crazy-good-kitchen",
     "name": "Crazy Good Kitchen",
     "country": "United States",
