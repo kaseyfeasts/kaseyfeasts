@@ -1,6 +1,32 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "crazy-good-kitchen",
+    "name": "Crazy Good Kitchen",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "268 Newbury St, Boston, MA 02116",
+    "lat": 42.34938471282914,
+    "lng": -71.08323974584401,
+    "foods": [
+      {
+        "cat": "Burgers",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DF5mh8fxxym/",
+        "series": "",
+        "ep": null
+      }
+    ],
+    "videos": [
+      {
+        "video": "https://www.instagram.com/p/DQmjDbaEXH0/",
+        "label": "Second Visit"
+      }
+    ]
+  },
+  {
     "id": "levain-bakery",
     "name": "Levain Bakery",
     "country": "United States",
