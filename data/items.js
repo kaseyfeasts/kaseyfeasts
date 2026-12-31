@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "roma-new-deal-fruit",
+    "name": "Roma",
+    "rating": 100,
+    "cat": "Sandwich (Sub)",
+    "sub": "Chicken Cutlet",
+    "spot": "new-deal-fruit"
+  },
+  {
     "id": "apple-fritter-frosty-s-donuts",
     "name": "Apple Fritter",
     "rating": 82.5,
