@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "hart-s-turkey-farm-restaurant",
+    "name": "Hart's Turkey Farm Restaurant",
+    "country": "United States",
+    "ne": true,
+    "state": "New Hampshire",
+    "city": "Meredith",
+    "address": "233 Daniel Webster Hwy, Meredith, NH 03253",
+    "lat": 43.64775314535084,
+    "lng": -71.49962561879236,
+    "foods": [
+      {
+        "cat": "American",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DITQ0cPxULw/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "quattro",
     "name": "Quattro",
     "country": "United States",
