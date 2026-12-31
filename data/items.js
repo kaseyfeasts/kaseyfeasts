@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "mediterranean-octopus-gusto-italian-cafe",
+    "name": "Mediterranean Octopus",
+    "rating": 80,
+    "cat": "NA",
+    "sub": "NA",
+    "spot": "gusto-italian-cafe"
+  },
+  {
     "id": "branzino-gusto-italian-cafe",
     "name": "Branzino",
     "rating": 85,
