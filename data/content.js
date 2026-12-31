@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "hokkaido-ramen-santouka",
+    "name": "Hokkaido Ramen Santouka",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Allston",
+    "address": "169 Brighton Ave, Allston, MA 02134",
+    "lat": 42.35360205101033,
+    "lng": -71.13298971553704,
+    "foods": [
+      {
+        "cat": "Ramen",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/DFRD7r3x_Sm/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "billy-s-sub-shop",
     "name": "Billy's Sub Shop",
     "country": "United States",
