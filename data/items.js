@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "pandan-coconut-donut-hole-foods",
+    "name": "Pandan Coconut Donut",
+    "rating": 82.5,
+    "cat": "Donut",
+    "sub": "Filled Donut (Other)",
+    "spot": "hole-foods"
+  },
+  {
     "id": "condensed-milk-cream-donut-hole-foods",
     "name": "Condensed Milk Cream Donut",
     "rating": 85,
