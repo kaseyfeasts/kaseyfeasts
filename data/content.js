@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "grindie",
+    "name": "Grindie",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Causeway Bay",
+    "address": "Empire Court, 2-4 Hysan Ave, Causeway Bay, Hong Kong Island, Hong Kong",
+    "lat": 22.278036207509178,
+    "lng": 114.1840748497561,
+    "foods": [
+      {
+        "cat": "Cantonese Dessert Shop",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DMVC6VxOG3C/",
+        "series": "gweilo-grub",
+        "ep": 29
+      }
+    ]
+  },
+  {
     "id": "flying-cock",
     "name": "Flying Cock",
     "country": "Hong Kong",
