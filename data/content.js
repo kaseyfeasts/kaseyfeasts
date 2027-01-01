@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "volo-craft-pizza",
+    "name": "Volo Craft Pizza",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Swampscott",
+    "address": "152 Humphrey St, Swampscott, MA 01907",
+    "lat": 42.4681814827643,
+    "lng": -70.91659798816839,
+    "foods": [
+      {
+        "cat": "Pizza",
+        "rating": 95,
+        "video": "https://www.instagram.com/p/DH58xwBRP4V/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "yankee-lobster",
     "name": "Yankee Lobster",
     "country": "United States",
