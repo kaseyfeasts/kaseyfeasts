@@ -85,7 +85,7 @@ const SPOTS = [
     "name": "The Grabber Hamburger Pub",
     "country": "Japan",
     "ne": false,
-    "state": "Chiyoda City",
+    "state": "NA",
     "city": "Tokyo",
     "address": "1 Chome-12-6 Kanda Sudacho, Chiyoda City, Tokyo 101-0041, Japan",
     "lat": 35.69560002910902,
