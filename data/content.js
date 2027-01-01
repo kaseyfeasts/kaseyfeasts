@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "zaap-thai",
+    "name": "Zaap Thai",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Wan Chai",
+    "address": "Hong Kong, Hong Kong Island, Wan Chai, Lun Fat St, 2號Shop C",
+    "lat": 22.276246661284826,
+    "lng": 114.17041795189064,
+    "foods": [
+      {
+        "cat": "Thai",
+        "rating": 97.5,
+        "video": "https://www.instagram.com/p/DHi1uLtpWBb/",
+        "series": "gweilo-grub",
+        "ep": 2
+      }
+    ]
+  },
+  {
     "id": "tokyolima",
     "name": "TokyoLima",
     "country": "Hong Kong",
