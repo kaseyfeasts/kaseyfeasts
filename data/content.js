@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "vission-bakery",
+    "name": "Vission Bakery",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "LGF, 7 Staunton St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.282072906068596,
+    "lng": 114.15305969393091,
+    "foods": [
+      {
+        "cat": "Bakery",
+        "rating": 90,
+        "video": "https://www.instagram.com/p/DKefePURD19/",
+        "series": "gweilo-grub",
+        "ep": 16
+      }
+    ]
+  },
+  {
     "id": "prince-and-the-peacock",
     "name": "Prince and The Peacock",
     "country": "Hong Kong",
