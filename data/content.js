@@ -1,6 +1,27 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "hole-foods",
+    "name": "Hole Foods",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "Kiosk LA15, 1/F, One International Finance Centre, 8 Finance St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.286148019955167,
+    "lng": 114.15807735160126,
+    "foods": [
+      {
+        "cat": "Donuts",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DMNU97ARPLm/",
+        "series": "gweilo-grub",
+        "ep": 27
+      }
+    ],
+    "closed": true
+  },
+  {
     "id": "lin-heung-lau",
     "name": "Lin Heung Lau",
     "country": "Hong Kong",
