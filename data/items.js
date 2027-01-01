@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "condensed-milk-cream-donut-hole-foods",
+    "name": "Condensed Milk Cream Donut",
+    "rating": 85,
+    "cat": "Donut",
+    "sub": "Filled Donut (Other)",
+    "spot": "hole-foods"
+  },
+  {
     "id": "glazed-donut-hole-foods",
     "name": "Glazed Donut",
     "rating": 90,
