@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "kai-kee-restaurant",
+    "name": "Kai Kee Restaurant",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sai Wan",
+    "address": "110-112號 Belcher's St, Sai Wan, Hong Kong Island, Hong Kong",
+    "lat": 22.284351137520105,
+    "lng": 114.1277922591313,
+    "foods": [
+      {
+        "cat": "Cha Chaan Teng",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DMcxSd4u8E6/",
+        "series": "gweilo-grub",
+        "ep": 30
+      }
+    ]
+  },
+  {
     "id": "grindie",
     "name": "Grindie",
     "country": "Hong Kong",
