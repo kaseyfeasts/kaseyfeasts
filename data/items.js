@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "cold-lobster-roll-yankee-lobster",
+    "name": "Cold Lobster Roll",
+    "rating": 67.5,
+    "cat": "Sandwich",
+    "sub": "Lobster Roll (Maine Style)",
+    "spot": "yankee-lobster"
+  },
+  {
     "id": "soppressata-pizza-quattro",
     "name": "Soppressata Pizza",
     "rating": 80,
