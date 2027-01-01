@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "signature-pork-banh-mi-soho-banh-mi",
+    "name": "Signature Pork Bánh Mì",
+    "rating": 92.5,
+    "cat": "Sandwich",
+    "sub": "Bánh Mì",
+    "spot": "soho-banh-mi"
+  },
+  {
     "id": "fried-chicken-burger-sick-burger",
     "name": "Fried Chicken Burger",
     "rating": 80,
