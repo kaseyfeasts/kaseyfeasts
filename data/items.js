@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "fried-chicken-burger-sick-burger",
+    "name": "Fried Chicken Burger",
+    "rating": 80,
+    "cat": "Sandwich",
+    "sub": "Fried Chicken",
+    "spot": "sick-burger"
+  },
+  {
     "id": "banh-mi-ac-biet-banh-mi-nem",
     "name": "Bánh Mì đặc Biệt",
     "rating": 87.5,
