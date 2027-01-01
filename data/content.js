@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "flying-cock",
+    "name": "Flying Cock",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sai Ying Pun",
+    "address": "70 High Street G/F, Hang Sing Mansion, Sai Ying Pun, Hong Kong Island, Hong Kong",
+    "lat": 22.28538060387192,
+    "lng": 114.14135396694122,
+    "foods": [
+      {
+        "cat": "Western",
+        "rating": 65,
+        "video": "https://www.instagram.com/p/DMSeDpuR01n/",
+        "series": "gweilo-grub",
+        "ep": 28
+      }
+    ]
+  },
+  {
     "id": "hole-foods",
     "name": "Hole Foods",
     "country": "Hong Kong",
