@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "neptune-oyster",
+    "name": "Neptune Oyster",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "63 Salem St APT 1, Boston, MA 02113",
+    "lat": 42.363552028695615,
+    "lng": -71.05613968310534,
+    "foods": [
+      {
+        "cat": "Seafood",
+        "rating": 92.5,
+        "video": "https://www.instagram.com/p/DJrCAKlxS-y/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "soho-banh-mi",
     "name": "SoHo Bánh Mì",
     "country": "Hong Kong",
