@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "the-barking-crab",
+    "name": "The Barking Crab",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "88 Sleeper St, Boston, MA 02210",
+    "lat": 42.35388707199983,
+    "lng": -71.04881074768832,
+    "foods": [
+      {
+        "cat": "Seafood",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/DHqfRemRV84/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "hart-s-turkey-farm-restaurant",
     "name": "Hart's Turkey Farm Restaurant",
     "country": "United States",
