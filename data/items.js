@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "banh-mi-thit-kho-da-gion-banh-mi-nem",
+    "name": "Bánh Mì Thit Kho Da Gion",
+    "rating": 92.5,
+    "cat": "Sandwich",
+    "sub": "Bánh Mì",
+    "spot": "banh-mi-nem"
+  },
+  {
     "id": "thai-tea-w-lemon-zaap-thai",
     "name": "Thai Tea w/ Lemon",
     "rating": 92.5,
