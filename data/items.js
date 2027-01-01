@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "prawn-cakes-zaap-thai",
+    "name": "Prawn Cakes",
+    "rating": 100,
+    "cat": "NA",
+    "sub": "NA",
+    "spot": "zaap-thai"
+  },
+  {
     "id": "chicken-satay-zaap-thai",
     "name": "Chicken Satay",
     "rating": 100,
