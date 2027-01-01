@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "chueca",
+    "name": "Chueca",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "8-10 Gough St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.284295123508343,
+    "lng": 114.15284932461127,
+    "foods": [
+      {
+        "cat": "Spanish",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DJ-d1YhxO8w/",
+        "series": "gweilo-grub",
+        "ep": 13
+      }
+    ]
+  },
+  {
     "id": "neptune-oyster",
     "name": "Neptune Oyster",
     "country": "United States",
