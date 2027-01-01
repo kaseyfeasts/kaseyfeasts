@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "tarone",
+    "name": "TARONE",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sai Ying Pun",
+    "address": "27 Pan Shui Street, Sai Ying Pun, Hong Kong Island, Hong Kong",
+    "lat": 22.28569800117515,
+    "lng": 114.13894635160082,
+    "foods": [
+      {
+        "cat": "Shaved Ice Dessert",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DMBu6SGR2Hz/",
+        "series": "gweilo-grub",
+        "ep": 25
+      }
+    ]
+  },
+  {
     "id": "cou-cou",
     "name": "Cou Cou {湊湊火鍋 · 茶米茶(南豐店)}",
     "country": "Hong Kong",
