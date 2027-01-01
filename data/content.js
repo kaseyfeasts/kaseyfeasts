@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "homemade-ramen-aoba",
+    "name": "Homemade Ramen Aoba",
+    "country": "Japan",
+    "ne": false,
+    "state": "Higashiyama Ward",
+    "city": "Kyoto",
+    "address": "211-6 Ikedonocho, Higashiyama Ward, Kyoto, 605-0848, Japan",
+    "lat": 34.996640529443084,
+    "lng": 135.77253095199896,
+    "foods": [
+      {
+        "cat": "Ramen",
+        "rating": 100,
+        "video": "https://www.instagram.com/p/DK4FG9sMMBs/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "vission-bakery",
     "name": "Vission Bakery",
     "country": "Hong Kong",
