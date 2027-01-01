@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "lin-heung-lau",
+    "name": "Lin Heung Lau",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sheung Wan",
+    "address": "Hong Kong, Hong Kong Island, Sheung Wan, Des Voeux Rd Central, 249號地下9及10號舖1樓及2樓東寧大廈至253號",
+    "lat": 22.286902781652586,
+    "lng": 114.15233701111619,
+    "foods": [
+      {
+        "cat": "Dim Sum",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DMDKVplxI1m/",
+        "series": "gweilo-grub",
+        "ep": 26
+      }
+    ]
+  },
+  {
     "id": "tarone",
     "name": "TARONE",
     "country": "Hong Kong",
