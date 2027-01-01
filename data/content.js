@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "feather-bone",
+    "name": "Feather & Bone",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Mid-Levels",
+    "address": "G/F, 38 Shelley St, Mid-Levels, Hong Kong Island, Hong Kong",
+    "lat": 22.280359364045648,
+    "lng": 114.15138256694078,
+    "foods": [
+      {
+        "cat": "Steakhouse",
+        "rating": 72.5,
+        "video": "https://www.instagram.com/p/DJVvDb3tKPV/",
+        "series": "gweilo-grub",
+        "ep": 11
+      }
+    ]
+  },
+  {
     "id": "little-napoli-pizzeria",
     "name": "Little Napoli Pizzeria",
     "country": "Hong Kong",
