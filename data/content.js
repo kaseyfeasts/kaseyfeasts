@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "banh-mi-nem",
+    "name": "Bánh Mì Nêm",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "Hong Kong, Hong Kong Island, Central, Chiu Lung St, 3號G/F",
+    "lat": 22.282583919109207,
+    "lng": 114.15639203076502,
+    "foods": [
+      {
+        "cat": "Vietnamese",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DH0iIjIRquc/",
+        "series": "gweilo-grub",
+        "ep": 5
+      }
+    ]
+  },
+  {
     "id": "lau-kee-boat-noodles",
     "name": "Lau Kee Boat Noodles (流記艇仔粉)",
     "country": "Hong Kong",
