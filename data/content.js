@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "one-dim-sum",
+    "name": "One Dim Sum",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "G/F, 44 Lyndhurst Terrace, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.282635091343874,
+    "lng": 114.15377784425965,
+    "foods": [
+      {
+        "cat": "Dim Sum",
+        "rating": 77.5,
+        "video": "https://www.instagram.com/p/DHsw8BtRWDf/",
+        "series": "gweilo-grub",
+        "ep": 4
+      }
+    ]
+  },
+  {
     "id": "zaap-thai",
     "name": "Zaap Thai",
     "country": "Hong Kong",
