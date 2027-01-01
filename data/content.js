@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "lau-kee-boat-noodles",
+    "name": "Lau Kee Boat Noodles (流記艇仔粉)",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Aberdeen",
+    "address": "Vessel No B145430, Aberdeen New Reclamation Area 2A, Aberdeen, Hong Kong Island, Hong Kong",
+    "lat": 22.24739666110312,
+    "lng": 114.1537287067006,
+    "foods": [
+      {
+        "cat": "Noodle Shop (Chinese)",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DJK6cJxRJtC/",
+        "series": "gweilo-grub",
+        "ep": 10
+      }
+    ]
+  },
+  {
     "id": "hutong",
     "name": "Hutong",
     "country": "Hong Kong",
