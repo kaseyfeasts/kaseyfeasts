@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "egg-tart-hole-foods",
+    "name": "Egg Tart",
+    "rating": 95,
+    "cat": "Pastry",
+    "sub": "Egg Tart",
+    "spot": "hole-foods"
+  },
+  {
     "id": "soy-sauce-ramen-w-hot-spring-egg-homemade-ramen-aoba",
     "name": "Soy Sauce Ramen w/ Hot Spring Egg",
     "rating": 100,
