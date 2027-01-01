@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "chullschick",
+    "name": "ChullsChick",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "Shop D, G/F, 45-53A Graham St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.282567550052644,
+    "lng": 114.1528143669411,
+    "foods": [
+      {
+        "cat": "Peruvian",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DLxDHK1M5_R/",
+        "series": "gweilo-grub",
+        "ep": 23
+      }
+    ]
+  },
+  {
     "id": "terracotta-lamma",
     "name": "Terracotta Lamma",
     "country": "Hong Kong",
