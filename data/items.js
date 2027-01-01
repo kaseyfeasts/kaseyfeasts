@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "deluxe-italian-bob-s-italian-foods",
+    "name": "Deluxe Italian",
+    "rating": 87.5,
+    "cat": "Sandwich (Sub)",
+    "sub": "Italian Cold Cut",
+    "spot": "bob-s-italian-foods"
+  },
+  {
     "id": "pepperoni-pizza-volo-craft-pizza",
     "name": "Pepperoni Pizza",
     "rating": 95,
