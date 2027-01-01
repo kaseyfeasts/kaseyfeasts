@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "wang-fu",
+    "name": "Wang Fu",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "168 Wellington St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.284705957561297,
+    "lng": 114.15326918043611,
+    "foods": [
+      {
+        "cat": "Dumplings",
+        "rating": 92.5,
+        "video": "https://www.instagram.com/p/DHgRKXwR5U6/",
+        "series": "gweilo-grub",
+        "ep": 1
+      }
+    ]
+  },
+  {
     "id": "bob-s-italian-foods",
     "name": "Bob's Italian Foods",
     "country": "United States",
