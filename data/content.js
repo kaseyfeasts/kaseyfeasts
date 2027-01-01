@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "le-colvert",
+    "name": "Le Colvert",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sai Ying Pun",
+    "address": "Shop 3, G/F, 321 Des Voeux Rd W, Sai Ying Pun, Hong Kong Island, Hong Kong",
+    "lat": 22.28791047117758,
+    "lng": 114.13910496878655,
+    "foods": [
+      {
+        "cat": "French",
+        "rating": 77.5,
+        "video": "https://www.instagram.com/p/DLH2bkzAPVw/",
+        "series": "gweilo-grub",
+        "ep": 17
+      }
+    ]
+  },
+  {
     "id": "homemade-ramen-aoba",
     "name": "Homemade Ramen Aoba",
     "country": "Japan",
