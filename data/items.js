@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "glazed-donut-hole-foods",
+    "name": "Glazed Donut",
+    "rating": 90,
+    "cat": "Donut",
+    "sub": "Yeast Donut (Glazed/Honey Dip)",
+    "spot": "hole-foods"
+  },
+  {
     "id": "egg-tart-hole-foods",
     "name": "Egg Tart",
     "rating": 95,
