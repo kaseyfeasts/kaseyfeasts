@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "new-punjab-club",
+    "name": "New Punjab Club",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "World Wide Commercial Building, 34 Wyndham St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.280180464312245,
+    "lng": 114.15528342645521,
+    "foods": [
+      {
+        "cat": "Punjabi",
+        "rating": 100,
+        "video": "https://www.instagram.com/p/DLZ7by3xYjQ/",
+        "series": "gweilo-grub",
+        "ep": 19
+      }
+    ]
+  },
+  {
     "id": "silk",
     "name": "Silk.",
     "country": "Hong Kong",
