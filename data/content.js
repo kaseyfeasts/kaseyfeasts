@@ -206,7 +206,7 @@ const SPOTS = [
     "country": "Japan",
     "ne": false,
     "state": "NA",
-    "city": "Tokyo",
+    "city": "Kyoto",
     "address": "211-6 Ikedonocho, Higashiyama Ward, Kyoto, 605-0848, Japan",
     "lat": 34.996640529443084,
     "lng": 135.77253095199896,
