@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "juno",
+    "name": "Juno",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sheung Wan",
+    "address": "88 Wing Lok St, Sheung Wan, Hong Kong Island, Hong Kong",
+    "lat": 22.28667659155265,
+    "lng": 114.15112730927133,
+    "foods": [
+      {
+        "cat": "Mediterranean",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DKCP0UFxhDz/",
+        "series": "gweilo-grub",
+        "ep": 14
+      }
+    ]
+  },
+  {
     "id": "chueca",
     "name": "Chueca",
     "country": "Hong Kong",
