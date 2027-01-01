@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "chicken-satay-zaap-thai",
+    "name": "Chicken Satay",
+    "rating": 100,
+    "cat": "NA",
+    "sub": "NA",
+    "spot": "zaap-thai"
+  },
+  {
     "id": "pork-cabbage-dumplings-wang-fu",
     "name": "Pork & Cabbage Dumplings",
     "rating": 92.5,
