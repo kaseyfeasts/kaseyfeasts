@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "sick-burger",
+    "name": "Sick! Burger",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Causeway Bay",
+    "address": "31 Haven St, Causeway Bay, Hong Kong Island, Hong Kong",
+    "lat": 22.277735180042285,
+    "lng": 114.18713665344598,
+    "foods": [
+      {
+        "cat": "Burgers",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DIDsISmxuaG/",
+        "series": "gweilo-grub",
+        "ep": 7
+      }
+    ]
+  },
+  {
     "id": "chom-chom",
     "name": "Chôm Chôm",
     "country": "Hong Kong",
