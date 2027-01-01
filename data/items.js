@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "salt-ramen-w-seasoned-egg-homemade-ramen-aoba",
+    "name": "Salt Ramen w/ Seasoned Egg",
+    "rating": 100,
+    "cat": "Soup/Stew",
+    "sub": "Ramen",
+    "spot": "homemade-ramen-aoba"
+  },
+  {
     "id": "lobster-spaghettini-neptune-oyster",
     "name": "Lobster Spaghettini",
     "rating": 92.5,
