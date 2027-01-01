@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "silk",
+    "name": "Silk.",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Causeway Bay",
+    "address": "Shop B216, 500 Hennessy Rd, Causeway Bay, Hong Kong Island, Hong Kong",
+    "lat": 22.27978190916022,
+    "lng": 114.18394143810629,
+    "foods": [
+      {
+        "cat": "Boba",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DLPi1OaRWm-/",
+        "series": "gweilo-grub",
+        "ep": 18
+      }
+    ]
+  },
+  {
     "id": "le-colvert",
     "name": "Le Colvert",
     "country": "Hong Kong",
