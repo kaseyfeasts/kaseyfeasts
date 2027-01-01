@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "pad-thai-w-prawns-zaap-thai",
+    "name": "Pad Thai w Prawns",
+    "rating": 95,
+    "cat": "NA",
+    "sub": "NA",
+    "spot": "zaap-thai"
+  },
+  {
     "id": "tom-yum-soup-zaap-thai",
     "name": "Tom Yum Soup",
     "rating": 97.5,
