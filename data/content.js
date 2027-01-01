@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "mendel-s",
+    "name": "Mendel's",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Kennedy Town",
+    "address": "66-68 Catchick St, Kennedy Town, Hong Kong Island, Hong Kong",
+    "lat": 22.283234462690903,
+    "lng": 114.12732648843499,
+    "foods": [
+      {
+        "cat": "Western",
+        "rating": 77.5,
+        "video": "https://www.instagram.com/p/DMoY3IIyqcG/",
+        "series": "gweilo-grub",
+        "ep": 31
+      }
+    ]
+  },
+  {
     "id": "kai-kee-restaurant",
     "name": "Kai Kee Restaurant",
     "country": "Hong Kong",
