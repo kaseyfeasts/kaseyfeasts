@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "coriander-pork-dumplings-wang-fu",
+    "name": "Coriander & Pork Dumplings",
+    "rating": 92.5,
+    "cat": "Dumpling",
+    "sub": "Jiaozi",
+    "spot": "wang-fu"
+  },
+  {
     "id": "bbq-sirloin-tips-cheese-bob-s-italian-foods",
     "name": "BBQ Sirloin Tips & Cheese",
     "rating": 87.5,
