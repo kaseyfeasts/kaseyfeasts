@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "chom-chom",
+    "name": "Chôm Chôm",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "58 Peel St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.282368811864085,
+    "lng": 114.15234033810601,
+    "foods": [
+      {
+        "cat": "Vietnamese",
+        "rating": 77.5,
+        "video": "https://www.instagram.com/p/DJkqcPztcDL/",
+        "series": "gweilo-grub",
+        "ep": 12
+      }
+    ]
+  },
+  {
     "id": "feather-bone",
     "name": "Feather & Bone",
     "country": "Hong Kong",
