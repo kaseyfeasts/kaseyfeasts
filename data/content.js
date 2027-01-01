@@ -17,6 +17,13 @@ const SPOTS = [
         "video": "https://www.instagram.com/p/DIDsISmxuaG/",
         "series": "gweilo-grub",
         "ep": 7
+      },
+      {
+        "cat": "Sandwiches",
+        "rating": 80,
+        "video": "",
+        "series": "",
+        "ep": null
       }
     ]
   },
