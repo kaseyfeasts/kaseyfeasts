@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "the-grabber-hamburger-pub",
+    "name": "The Grabber Hamburger Pub",
+    "country": "Japan",
+    "ne": false,
+    "state": "Chiyoda City",
+    "city": "Tokyo",
+    "address": "1 Chome-12-6 Kanda Sudacho, Chiyoda City, Tokyo 101-0041, Japan",
+    "lat": 35.69560002910902,
+    "lng": 139.7696496808615,
+    "foods": [
+      {
+        "cat": "Burgers",
+        "rating": 92.5,
+        "video": "https://www.instagram.com/p/DLmoD9nR7x2/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "po-kee-bbq-restaurant",
     "name": "Po Kee BBQ Restaurant",
     "country": "Hong Kong",
