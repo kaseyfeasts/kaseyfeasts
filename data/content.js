@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "tonkatsu-hasegawa-higashi-ginza",
+    "name": "Tonkatsu Hasegawa Higashi Ginza",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒104-0045 Tokyo, Chuo City, Tsukiji, 1 Chome−13−11 高橋ビル 1F",
+    "lat": 35.6679343457554,
+    "lng": 139.76986341154077,
+    "foods": [
+      {
+        "cat": "Tonkatsu",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DL2ODRFxwFk/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "kobe-beef-steak-mouriya-gion",
     "name": "Kobe Beef Steak Mouriya Gion",
     "country": "Japan",
