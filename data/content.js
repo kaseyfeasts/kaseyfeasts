@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "hutong",
+    "name": "Hutong",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Kowloon",
+    "city": "Tsim Sha Tsui",
+    "address": "H Zentre, 18/F, 15 Middle Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+    "lat": 22.295672848184086,
+    "lng": 114.17335781111683,
+    "foods": [
+      {
+        "cat": "Chinese",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/DH-6GfSxcJb/",
+        "series": "gweilo-grub",
+        "ep": 6
+      }
+    ]
+  },
+  {
     "id": "one-dim-sum",
     "name": "One Dim Sum",
     "country": "Hong Kong",
