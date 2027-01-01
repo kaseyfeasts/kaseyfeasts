@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "bbq-sirloin-tips-cheese-bob-s-italian-foods",
+    "name": "BBQ Sirloin Tips & Cheese",
+    "rating": 87.5,
+    "cat": "Sandwich (Sub)",
+    "sub": "Steak Tip",
+    "spot": "bob-s-italian-foods"
+  },
+  {
     "id": "deluxe-italian-bob-s-italian-foods",
     "name": "Deluxe Italian",
     "rating": 87.5,
