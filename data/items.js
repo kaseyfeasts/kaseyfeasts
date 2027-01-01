@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "chocolate-chip-banana-bread-hole-foods",
+    "name": "Chocolate Chip Banana Bread",
+    "rating": 80,
+    "cat": "Sweet Bread",
+    "sub": "Banana Bread",
+    "spot": "hole-foods"
+  },
+  {
     "id": "pandan-coconut-donut-hole-foods",
     "name": "Pandan Coconut Donut",
     "rating": 82.5,
