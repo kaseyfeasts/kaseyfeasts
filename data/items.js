@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "house-smoked-pastrami-mendel-s",
+    "name": "House Smoked Pastrami",
+    "rating": 85,
+    "cat": "Sandwich",
+    "sub": "Reuben",
+    "spot": "mendel-s"
+  },
+  {
     "id": "chocolate-chip-banana-bread-hole-foods",
     "name": "Chocolate Chip Banana Bread",
     "rating": 80,
