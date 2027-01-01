@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "pepperoni-pizza-volo-craft-pizza",
+    "name": "Pepperoni Pizza",
+    "rating": 95,
+    "cat": "Pizza",
+    "sub": "Detroit Style Pizza",
+    "spot": "volo-craft-pizza"
+  },
+  {
     "id": "cold-lobster-roll-yankee-lobster",
     "name": "Cold Lobster Roll",
     "rating": 67.5,
