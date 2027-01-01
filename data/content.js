@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "little-napoli-pizzeria",
+    "name": "Little Napoli Pizzeria",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Wan Chai",
+    "address": "6-16 Tai Wong St E, Wan Chai, Hong Kong Island, Hong Kong",
+    "lat": 22.275976955017363,
+    "lng": 114.17130689577552,
+    "foods": [
+      {
+        "cat": "Pizza",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DIxPY6Jz-K1/",
+        "series": "gweilo-grub",
+        "ep": 9
+      }
+    ]
+  },
+  {
     "id": "banh-mi-nem",
     "name": "Bánh Mì Nêm",
     "country": "Hong Kong",
