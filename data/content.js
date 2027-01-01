@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "soho-banh-mi",
+    "name": "SoHo Bánh Mì",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "1/F, 99 Queen's Road Central, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.2858400066187,
+    "lng": 114.15465416555118,
+    "foods": [
+      {
+        "cat": "Vietnamese",
+        "rating": 92.5,
+        "video": "https://www.instagram.com/p/DInLBO2RaNY/",
+        "series": "gweilo-grub",
+        "ep": 8
+      }
+    ]
+  },
+  {
     "id": "sick-burger",
     "name": "Sick! Burger",
     "country": "Hong Kong",
