@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "pork-cabbage-dumplings-wang-fu",
+    "name": "Pork & Cabbage Dumplings",
+    "rating": 92.5,
+    "cat": "Dumpling",
+    "sub": "Jiaozi",
+    "spot": "wang-fu"
+  },
+  {
     "id": "coriander-pork-dumplings-wang-fu",
     "name": "Coriander & Pork Dumplings",
     "rating": 92.5,
