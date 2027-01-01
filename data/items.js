@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "banh-mi-ac-biet-banh-mi-nem",
+    "name": "Bánh Mì đặc Biệt",
+    "rating": 87.5,
+    "cat": "Sandwich",
+    "sub": "Bánh Mì",
+    "spot": "banh-mi-nem"
+  },
+  {
     "id": "banh-mi-thit-kho-da-gion-banh-mi-nem",
     "name": "Bánh Mì Thit Kho Da Gion",
     "rating": 92.5,
