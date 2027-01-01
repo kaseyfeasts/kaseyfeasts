@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "yankee-lobster",
+    "name": "Yankee Lobster",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Boston",
+    "address": "300 Northern Ave, Boston, MA 02210",
+    "lat": 42.34804423393785,
+    "lng": -71.03601050535876,
+    "foods": [
+      {
+        "cat": "Seafood",
+        "rating": 62.5,
+        "video": "https://www.instagram.com/p/DGvj0riRGEl/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "the-barking-crab",
     "name": "The Barking Crab",
     "country": "United States",
