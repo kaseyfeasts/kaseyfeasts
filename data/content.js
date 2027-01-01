@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "bob-s-italian-foods",
+    "name": "Bob's Italian Foods",
+    "country": "United States",
+    "ne": true,
+    "state": "Massachusetts",
+    "city": "Medford",
+    "address": "324 Main St, Medford, MA 02155",
+    "lat": 42.407643151057854,
+    "lng": -71.10870396302597,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DJEnKZHS63x/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "volo-craft-pizza",
     "name": "Volo Craft Pizza",
     "country": "United States",
