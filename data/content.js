@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "terracotta-lamma",
+    "name": "Terracotta Lamma",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "New Territories",
+    "city": "Lamma Island",
+    "address": "G/F, 47 Yung Shue Wan Main St, Lamma Island, New Territories, Hong Kong",
+    "lat": 22.225950413417692,
+    "lng": 114.111413853445,
+    "foods": [
+      {
+        "cat": "Mediterranean",
+        "rating": 72.5,
+        "video": "https://www.instagram.com/p/DLuhyZ2tlV4/",
+        "series": "gweilo-grub",
+        "ep": 22
+      }
+    ]
+  },
+  {
     "id": "the-grabber-hamburger-pub",
     "name": "The Grabber Hamburger Pub",
     "country": "Japan",
