@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "longan-tea-zaap-thai",
+    "name": "Longan Tea",
+    "rating": 92.5,
+    "cat": "Cold Beverage",
+    "sub": "Cold Tea",
+    "spot": "zaap-thai"
+  },
+  {
     "id": "pad-thai-w-prawns-zaap-thai",
     "name": "Pad Thai w Prawns",
     "rating": 95,
