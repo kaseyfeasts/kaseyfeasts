@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "lobster-shack-steak-house",
+    "name": "Lobster Shack Steak House",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sai Ying Pun",
+    "address": "G/ F , Hang Sing Mansion , 48-78, 72 High St, Sai Ying Pun, Hong Kong Island, Hong Kong",
+    "lat": 22.28534274898301,
+    "lng": 114.14132836878599,
+    "foods": [
+      {
+        "cat": "Surf & Turf",
+        "rating": 65,
+        "video": "https://www.instagram.com/p/DLcc3GuxLIK/",
+        "series": "gweilo-grub",
+        "ep": 20
+      }
+    ]
+  },
+  {
     "id": "new-punjab-club",
     "name": "New Punjab Club",
     "country": "Hong Kong",
