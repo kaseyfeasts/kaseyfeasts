@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "lobster-spaghettini-neptune-oyster",
+    "name": "Lobster Spaghettini",
+    "rating": 92.5,
+    "cat": "Pasta Dish",
+    "sub": "Other",
+    "spot": "neptune-oyster"
+  },
+  {
     "id": "signature-pork-banh-mi-soho-banh-mi",
     "name": "Signature Pork Bánh Mì",
     "rating": 92.5,
