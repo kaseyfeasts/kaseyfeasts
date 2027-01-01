@@ -1,6 +1,27 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "cou-cou",
+    "name": "Cou Cou {湊湊火鍋 · 茶米茶(南豐店)}",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "Hong Kong, Central, Des Voeux Rd Central, 173號HK 香港島 中環Nan Fung Place 1樓1-2號舖",
+    "lat": 22.286033781380954,
+    "lng": 114.1543127708533,
+    "foods": [
+      {
+        "cat": "Hot Pot",
+        "rating": 75,
+        "video": "https://www.instagram.com/p/DL-Bl7mRX5i/",
+        "series": "gweilo-grub",
+        "ep": 24
+      }
+    ],
+    "closed": true
+  },
+  {
     "id": "tonkatsu-hasegawa-higashi-ginza",
     "name": "Tonkatsu Hasegawa Higashi Ginza",
     "country": "Japan",
