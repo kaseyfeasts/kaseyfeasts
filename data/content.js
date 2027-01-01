@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "po-kee-bbq-restaurant",
+    "name": "Po Kee BBQ Restaurant",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Shek Tong Tsui",
+    "address": "425 Queen's Rd W, Shek Tong Tsui, Hong Kong Island, Hong Kong",
+    "lat": 22.28624953750605,
+    "lng": 114.13633908043629,
+    "foods": [
+      {
+        "cat": "Cantonese BBQ",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DLkE1i3xXQ3/",
+        "series": "gweilo-grub",
+        "ep": 21
+      }
+    ]
+  },
+  {
     "id": "lobster-shack-steak-house",
     "name": "Lobster Shack Steak House",
     "country": "Hong Kong",
