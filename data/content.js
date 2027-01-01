@@ -1,6 +1,27 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "tokyolima",
+    "name": "TokyoLima",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "地舖, Car Po Commercial Building, G/F Car Po Commercial Building 18-20, 18-20號 Lyndhurst Terrace, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.282362711869514,
+    "lng": 114.15454135160097,
+    "foods": [
+      {
+        "cat": "Nikkei",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DHn0x0mxtJd/",
+        "series": "gweilo-grub",
+        "ep": 3
+      }
+    ],
+    "closed": true
+  },
+  {
     "id": "wang-fu",
     "name": "Wang Fu",
     "country": "Hong Kong",
