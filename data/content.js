@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "kobe-beef-steak-mouriya-gion",
+    "name": "Kobe Beef Steak Mouriya Gion",
+    "country": "Japan",
+    "ne": false,
+    "state": "Higashiyama Ward",
+    "city": "Kyoto",
+    "address": "Japan, 〒605-0802 Kyoto, Higashiyama Ward, Yamatocho, 7−1 祇園モーリヤビル 1F",
+    "lat": 35.00355240089323,
+    "lng": 135.7727928115149,
+    "foods": [
+      {
+        "cat": "Teppanyaki",
+        "rating": 95,
+        "video": "https://www.instagram.com/p/DLzrXgSu4PG/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "chullschick",
     "name": "ChullsChick",
     "country": "Hong Kong",
