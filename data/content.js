@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "prince-and-the-peacock",
+    "name": "Prince and The Peacock",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "2/F, Central Magistracy, Tai Kwun, 1 Arbuthnot Rd, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.28140684576201,
+    "lng": 114.15396935160096,
+    "foods": [
+      {
+        "cat": "Indian",
+        "rating": 90,
+        "video": "https://www.instagram.com/p/DKUWiurRyxI/",
+        "series": "gweilo-grub",
+        "ep": 15
+      }
+    ]
+  },
+  {
     "id": "juno",
     "name": "Juno",
     "country": "Hong Kong",
