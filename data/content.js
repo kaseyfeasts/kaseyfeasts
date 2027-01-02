@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "lanikai-juice",
+    "name": "Lanikai Juice (ラニカイジュース 表参道店)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 6 Chome−3−5 NCビルディング １F",
+    "lat": 35.66809999360982,
+    "lng": 139.70573049154743,
+    "foods": [
+      {
+        "cat": "Juice/Smoothie/Bowl",
+        "rating": 62.5,
+        "video": "https://www.instagram.com/p/DPOOWWtkUiO/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "kurikoan",
     "name": "Kurikoan (横浜くりこ庵 秋葉原店)",
     "country": "Japan",
