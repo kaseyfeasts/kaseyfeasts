@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "fish-fillet-sando-elephant-grounds",
+    "name": "Fish Fillet Sando",
+    "rating": 90,
+    "cat": "Sandwich",
+    "sub": "Fish",
+    "spot": "elephant-grounds"
+  },
+  {
     "id": "house-smoked-pastrami-mendel-s",
     "name": "House Smoked Pastrami",
     "rating": 85,
