@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "azabusabo-hokkaido-ice-cream",
+    "name": "Azabusabo Hokkaido Ice Cream (麻布茶房 北海道アイスクリーム)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒101-0021 Tokyo, Chiyoda City, Sotokanda, 1 Chome−17−4 Jr東日本ホテルメッツ 秋葉原 1F",
+    "lat": 35.69835892445902,
+    "lng": 139.7726092032072,
+    "foods": [
+      {
+        "cat": "Ice Cream",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DPYoYzhEcKO/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "fuku-cafe",
     "name": "Fuku Cafe (福カフェ)",
     "country": "Japan",
