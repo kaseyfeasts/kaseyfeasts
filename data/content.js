@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "seasonal-dishes",
+    "name": "Seasonal Dishes (旬肴 ひなか)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Kyoto",
+    "address": "Japan, 〒604-8015 Kyoto, Nakagyo Ward, Nabeyacho, 214-1 朝日先斗ビル 1階奥",
+    "lat": 35.00487904684516,
+    "lng": 135.77090117561315,
+    "foods": [
+      {
+        "cat": "Japanese",
+        "rating": 75,
+        "video": "https://www.instagram.com/p/DP05wm8DQtU/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "ginza-petit-custa",
     "name": "GINZA Petit Custa",
     "country": "Japan",
