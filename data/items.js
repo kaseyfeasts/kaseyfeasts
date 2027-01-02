@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "chocolate-chip-cookie-passione-panini",
+    "name": "Chocolate Chip Cookie",
+    "rating": 95,
+    "cat": "Cookie",
+    "sub": "Chocolate Chip Cookie",
+    "spot": "passione-panini"
+  },
+  {
     "id": "chicken-caesar-salad-wrap-vinny-s-cafe",
     "name": "Chicken Caesar Salad Wrap",
     "rating": 95,
