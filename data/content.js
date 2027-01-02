@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "chi-tachinomi",
+    "name": "CHI Tachinomi",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "Shop A, G/f, Star Ferry Pier, No.7 Ferry Pier, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.28723834521249,
+    "lng": 114.16101113810629,
+    "foods": [
+      {
+        "cat": "Japanese",
+        "rating": 72.5,
+        "video": "https://www.instagram.com/p/DN0NYDZWmMq/",
+        "series": "gweilo-grub",
+        "ep": 46
+      }
+    ]
+  },
+  {
     "id": "truffle-bakery",
     "name": "Truffle Bakery",
     "country": "Hong Kong",
