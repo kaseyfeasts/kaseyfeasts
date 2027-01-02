@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "papa-gomes",
+    "name": "Papa Gomes",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Mid-Levels",
+    "address": "31-37 Mosque St, Mid-Levels, Hong Kong Island, Hong Kong",
+    "lat": 22.280535442022884,
+    "lng": 114.1512372092713,
+    "foods": [
+      {
+        "cat": "Indian",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/DNVM91otiCq/",
+        "series": "gweilo-grub",
+        "ep": 40
+      }
+    ]
+  },
+  {
     "id": "sister-wah",
     "name": "Sister Wah",
     "country": "Hong Kong",
