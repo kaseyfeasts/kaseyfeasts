@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "top-blade-steak-lab",
+    "name": "Top Blade Steak Lab",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "G/f, 11 Stanley St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.282505126941505,
+    "lng": 114.15580346694095,
+    "foods": [
+      {
+        "cat": "Steakhouse",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/DPD7OYRkZXQ/",
+        "series": "gweilo-grub",
+        "ep": 52
+      }
+    ]
+  },
+  {
     "id": "check-in-taipei",
     "name": "Check In Taipei",
     "country": "Hong Kong",
