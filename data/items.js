@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "custard-tart-original-soft-thunder-bakery-cafe",
+    "name": "Custard Tart Original",
+    "rating": 90,
+    "cat": "Pastry",
+    "sub": "Egg Tart",
+    "spot": "soft-thunder-bakery-cafe"
+  },
+  {
     "id": "fish-fillet-sando-elephant-grounds",
     "name": "Fish Fillet Sando",
     "rating": 90,
