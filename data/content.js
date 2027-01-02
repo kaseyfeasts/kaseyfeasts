@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "law-of-yogurt",
+    "name": "Law Of Yogurt",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sai Ying Pun",
+    "address": "Hong Kong, Hong Kong Island, Sai Ying Pun, Second St, 1號, Tung Cheung Building, 地下D號舖",
+    "lat": 22.286447509766134,
+    "lng": 114.14350753810612,
+    "foods": [
+      {
+        "cat": "Frozen Yogurt",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DM2bEXCRsSJ/",
+        "series": "gweilo-grub",
+        "ep": 34
+      }
+    ]
+  },
+  {
     "id": "mendel-s",
     "name": "Mendel's",
     "country": "Hong Kong",
