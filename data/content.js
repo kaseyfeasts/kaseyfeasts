@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "oolaa",
+    "name": "Oolaa",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Kennedy Town",
+    "address": "G/F, 83 Catchick St, Kennedy Town, Hong Kong Island, Hong Kong",
+    "lat": 22.283339714268777,
+    "lng": 114.12721196727887,
+    "foods": [
+      {
+        "cat": "Western",
+        "rating": 72.5,
+        "video": "https://www.instagram.com/p/DPvwIXykYaX/",
+        "series": "gweilo-grub",
+        "ep": 54
+      }
+    ]
+  },
+  {
     "id": "seasonal-dishes",
     "name": "Seasonal Dishes (旬肴 ひなか)",
     "country": "Japan",
