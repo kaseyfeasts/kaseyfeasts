@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "chuka-soba-rantan",
+    "name": "Chuka-Soba Rantan (中華そば らんたん)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Kyoto",
+    "address": "Japan, 〒604-8001 Kyoto, Nakagyo Ward, Kamiosakacho, 528 遊里香ビル 1階",
+    "lat": 35.00965212249604,
+    "lng": 135.7707270474696,
+    "foods": [
+      {
+        "cat": "Ramen",
+        "rating": 77.5,
+        "video": "https://www.instagram.com/p/DP3eh1pDXiO/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "oolaa",
     "name": "Oolaa",
     "country": "Hong Kong",
