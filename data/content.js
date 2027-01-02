@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "shop-b",
+    "name": "Shop B (路邊攤)",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sai Ying Pun",
+    "address": "Shop B, 10-14 Fuk Sau Ln, Sai Ying Pun, Hong Kong Island, Hong Kong",
+    "lat": 22.286192482763045,
+    "lng": 114.1404073669409,
+    "foods": [
+      {
+        "cat": "Chinese",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DM45P7ROJwj/",
+        "series": "gweilo-grub",
+        "ep": 35
+      }
+    ]
+  },
+  {
     "id": "law-of-yogurt",
     "name": "Law Of Yogurt",
     "country": "Hong Kong",
