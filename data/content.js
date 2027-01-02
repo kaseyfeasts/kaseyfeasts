@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "the-red-cuisine",
+    "name": "The Red Cuisine",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Quarry Bay",
+    "address": "Riviera Mansion, 18-22 Hoi Tai St, Quarry Bay, Hong Kong Island, Hong Kong",
+    "lat": 22.288257672656606,
+    "lng": 114.21126691542642,
+    "foods": [
+      {
+        "cat": "Sichuanese",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DOR7bHMEtDs/",
+        "series": "gweilo-grub",
+        "ep": 48
+      }
+    ]
+  },
+  {
     "id": "teemtonefai",
     "name": "TEEMTONEfai",
     "country": "Hong Kong",
