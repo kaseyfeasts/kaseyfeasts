@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "custard-tart-coffee-mochi-soft-thunder-bakery-cafe",
+    "name": "Custard Tart Coffee Mochi",
+    "rating": 87.5,
+    "cat": "Pastry",
+    "sub": "Egg Tart",
+    "spot": "soft-thunder-bakery-cafe"
+  },
+  {
     "id": "custard-tart-original-soft-thunder-bakery-cafe",
     "name": "Custard Tart Original",
     "rating": 90,
