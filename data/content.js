@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "little-greek-fresh-grill",
+    "name": "Little Greek Fresh Grill",
+    "country": "United States",
+    "ne": false,
+    "state": "Florida",
+    "city": "Boca Raton",
+    "address": "21200 St Andrews Blvd, Boca Raton, FL 33433",
+    "lat": 26.36227781521269,
+    "lng": -80.13683834847284,
+    "foods": [
+      {
+        "cat": "Greek",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DQEnqF_kXk6/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "ginza-tsuboyaki-imo",
     "name": "Ginza Tsuboyaki-imo (銀座つぼやきいも)",
     "country": "Japan",
