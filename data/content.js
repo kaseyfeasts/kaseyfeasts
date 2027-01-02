@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "vinny-s-cafe",
+    "name": "Vinny's Cafe",
+    "country": "United States",
+    "ne": false,
+    "state": "Florida",
+    "city": "Boca Raton",
+    "address": "3013 Yamato Rd b8, Boca Raton, FL 33434",
+    "lat": 26.39604333704113,
+    "lng": -80.14925027528065,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 95,
+        "video": "https://www.instagram.com/p/DQIRELvEWLS/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "little-greek-fresh-grill",
     "name": "Little Greek Fresh Grill",
     "country": "United States",
