@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "ginza-petit-custa",
+    "name": "GINZA Petit Custa",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 4 Chome−14−2 XCDビル 1F",
+    "lat": 35.669494727453035,
+    "lng": 139.76934970888738,
+    "foods": [
+      {
+        "cat": "Taiyaki",
+        "rating": 72.5,
+        "video": "https://www.instagram.com/p/DPyU34IjR9o/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "ramuchan",
     "name": "Ramuchan (大衆ジンギスカン酒場 ラムちゃん 有楽町店)",
     "country": "Japan",
