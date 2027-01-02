@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "kurikoan",
+    "name": "Kurikoan (横浜くりこ庵 秋葉原店)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒101-0021 Tokyo, Chiyoda City, Sotokanda, 1 Chome−15−1 1F",
+    "lat": 35.697961159016764,
+    "lng": 139.77140469076048,
+    "foods": [
+      {
+        "cat": "Taiyaki",
+        "rating": 60,
+        "video": "https://www.instagram.com/p/DPL3TpSDX_4/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "honky-tonks-tavern",
     "name": "Honky Tonks Tavern",
     "country": "Hong Kong",
