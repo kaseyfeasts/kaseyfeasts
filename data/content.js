@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "waguri-senmon-saori",
+    "name": "Waguri Senmon Saori",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Kyoto",
+    "address": "Japan, 〒600-8014 Kyoto, Shimogyo Ward, Izumiyacho, 170-1",
+    "lat": 35.00034589734926,
+    "lng": 135.76909662316388,
+    "foods": [
+      {
+        "cat": "Cafe",
+        "rating": 65,
+        "video": "https://www.instagram.com/p/DPQ5_b9EcA5/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "lanikai-juice",
     "name": "Lanikai Juice (ラニカイジュース 表参道店)",
     "country": "Japan",
