@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "check-in-taipei",
+    "name": "Check In Taipei",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Kowloon",
+    "city": "Tsim Sha Tsui",
+    "address": "Shop 2204-6, Level, Harbour City, 2 Gateway Blvd, Tsim Sha Tsui, Kowloon, Hong Kong",
+    "lat": 22.299068795165507,
+    "lng": 114.16837962461148,
+    "foods": [
+      {
+        "cat": "Taiwanese",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DOsv_BBiWFS/",
+        "series": "gweilo-grub",
+        "ep": 51
+      }
+    ]
+  },
+  {
     "id": "c-dessert",
     "name": "C Dessert",
     "country": "Hong Kong",
