@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "unicorn-puff-chocolate-soft-thunder-bakery-cafe",
+    "name": "Unicorn Puff Chocolate",
+    "rating": 72.5,
+    "cat": "Pastry",
+    "sub": "Other",
+    "spot": "soft-thunder-bakery-cafe"
+  },
+  {
     "id": "custard-tart-coffee-mochi-soft-thunder-bakery-cafe",
     "name": "Custard Tart Coffee Mochi",
     "rating": 87.5,
