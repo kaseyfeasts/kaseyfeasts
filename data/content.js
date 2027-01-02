@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "narutotaiyaki-honpo-gion-shijo",
+    "name": "Narutotaiyaki Honpo Gion Shijo (鳴門鯛焼本舗 祇園四条店)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Kyoto",
+    "address": "Japan, 〒605-0075 Kyoto, Higashiyama Ward, Nakanocho",
+    "lat": 35.00410605880684,
+    "lng": 135.77275212251726,
+    "foods": [
+      {
+        "cat": "Taiyaki",
+        "rating": 62.5,
+        "video": "https://www.instagram.com/p/DPgTVCrEXym/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "azabusabo-hokkaido-ice-cream",
     "name": "Azabusabo Hokkaido Ice Cream (麻布茶房 北海道アイスクリーム)",
     "country": "Japan",
