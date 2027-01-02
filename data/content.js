@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "horai",
+    "name": "Horai (おそば宝来)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Kyoto",
+    "address": "338-4 Gionmachi Kitagawa, Higashiyama Ward, Kyoto, 605-0073, Japan",
+    "lat": 35.00440593164604,
+    "lng": 135.77600787076923,
+    "foods": [
+      {
+        "cat": "Japanese",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DPqp9ZtEWZ_/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "gindaco-takoyaki",
     "name": "Gindaco Takoyaki (築地銀だこ 築地本店)",
     "country": "Japan",
