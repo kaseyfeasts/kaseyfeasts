@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "soft-thunder-bakery-cafe",
+    "name": "Soft Thunder Bakery Cafe",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Wan Chai",
+    "address": "Shop B, G/F, 31 Queen's Rd E, Wan Chai, Hong Kong Island, Hong Kong",
+    "lat": 22.27691818844077,
+    "lng": 114.16863782461073,
+    "foods": [
+      {
+        "cat": "Bakery",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DNiEhotxKAa/",
+        "series": "gweilo-grub",
+        "ep": 42
+      }
+    ]
+  },
+  {
     "id": "sunset-pier",
     "name": "Sunset Pier",
     "country": "Hong Kong",
