@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "ginza-tsuboyaki-imo",
+    "name": "Ginza Tsuboyaki-imo (銀座つぼやきいも)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 7 Chome−6−4 GINZA7BLDG 1階",
+    "lat": 35.669814272968814,
+    "lng": 139.76207041434165,
+    "foods": [
+      {
+        "cat": "Yaki Imo",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DQB1JH0kZwd/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "chuka-soba-rantan",
     "name": "Chuka-Soba Rantan (中華そば らんたん)",
     "country": "Japan",
