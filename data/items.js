@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "kimchi-fried-chicken-panini-passione-panini",
+    "name": "Kimchi Fried Chicken Panini",
+    "rating": 95,
+    "cat": "Sandwich",
+    "sub": "Fried Chicken",
+    "spot": "passione-panini"
+  },
+  {
     "id": "chocolate-chip-cookie-passione-panini",
     "name": "Chocolate Chip Cookie",
     "rating": 95,
