@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "chicken-caesar-salad-wrap-vinny-s-cafe",
+    "name": "Chicken Caesar Salad Wrap",
+    "rating": 95,
+    "cat": "Sandwich (Wrap)",
+    "sub": "Chicken Caesar",
+    "spot": "vinny-s-cafe"
+  },
+  {
     "id": "unicorn-puff-original-soft-thunder-bakery-cafe",
     "name": "Unicorn Puff Original",
     "rating": 65,
