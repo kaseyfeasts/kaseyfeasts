@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "honky-tonks-tavern",
+    "name": "Honky Tonks Tavern",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "Honky Tonks Tavern, Man Hing Ln, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.283503266105313,
+    "lng": 114.1526822804359,
+    "foods": [
+      {
+        "cat": "American",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DPGtrboEbd9/",
+        "series": "gweilo-grub",
+        "ep": 53
+      }
+    ]
+  },
+  {
     "id": "top-blade-steak-lab",
     "name": "Top Blade Steak Lab",
     "country": "Hong Kong",
