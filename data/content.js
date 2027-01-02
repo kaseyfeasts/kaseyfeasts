@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "teemtonefai",
+    "name": "TEEMTONEfai",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Tai Ping Shan",
+    "address": "19 Upper Lascar Row, Tai Ping Shan, Hong Kong Island, Hong Kong",
+    "lat": 22.28671527744733,
+    "lng": 114.14951977351119,
+    "foods": [
+      {
+        "cat": "Gelato",
+        "rating": 80,
+        "video": "https://www.instagram.com/p/DOGV3HbkZWI/",
+        "series": "gweilo-grub",
+        "ep": 47
+      }
+    ]
+  },
+  {
     "id": "chi-tachinomi",
     "name": "CHI Tachinomi",
     "country": "Hong Kong",
