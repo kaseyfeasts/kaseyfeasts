@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "truffle-bakery",
+    "name": "Truffle Bakery",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Causeway Bay",
+    "address": "G/F, The Hedon, 11 Matheson St, Causeway Bay, Hong Kong Island, Hong Kong",
+    "lat": 22.277949795643828,
+    "lng": 114.18241809577593,
+    "foods": [
+      {
+        "cat": "Bakery",
+        "rating": 85,
+        "video": "https://www.instagram.com/p/DNsgNPM4h0v/",
+        "series": "gweilo-grub",
+        "ep": 45
+      }
+    ]
+  },
+  {
     "id": "la-volta",
     "name": "La Volta",
     "country": "Hong Kong",
