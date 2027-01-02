@@ -1,6 +1,14 @@
 // Food item rankings managed by Kasey Feasts Admin.
 const ITEMS = [
   {
+    "id": "burrata-pesto-mortadella-panini-passione-panini",
+    "name": "Burrata Pesto Mortadella Panini",
+    "rating": 92.5,
+    "cat": "Sandwich",
+    "sub": "Italian Cold Cut",
+    "spot": "passione-panini"
+  },
+  {
     "id": "kimchi-fried-chicken-panini-passione-panini",
     "name": "Kimchi Fried Chicken Panini",
     "rating": 95,
