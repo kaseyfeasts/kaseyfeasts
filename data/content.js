@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "elephant-grounds",
+    "name": "Elephant Grounds",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Kowloon",
+    "city": "Tsim Sha Tsui",
+    "address": "Shop G73-G77, G/F Tsim Sha Tsui Cente, 66 Mody Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+    "lat": 22.29872988679998,
+    "lng": 114.17801187577594,
+    "foods": [
+      {
+        "cat": "Cafe",
+        "rating": 75,
+        "video": "https://www.instagram.com/p/DM-B2pwOLrt/",
+        "series": "gweilo-grub",
+        "ep": 36
+      }
+    ]
+  },
+  {
     "id": "shop-b",
     "name": "Shop B (路邊攤)",
     "country": "Hong Kong",
