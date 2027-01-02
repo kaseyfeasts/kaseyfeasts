@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "passione-panini",
+    "name": "Passione (Panini)",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sheung Wan",
+    "address": "G/F, 10 Mercer St, Sheung Wan, Hong Kong Island, Hong Kong",
+    "lat": 22.28553793797017,
+    "lng": 114.15196414409934,
+    "foods": [
+      {
+        "cat": "Sandwiches",
+        "rating": 95,
+        "video": "https://www.instagram.com/p/DQMISgiDQFx/",
+        "series": "gweilo-grub",
+        "ep": 55
+      }
+    ]
+  },
+  {
     "id": "vinny-s-cafe",
     "name": "Vinny's Cafe",
     "country": "United States",
