@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "la-volta",
+    "name": "La Volta",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Causeway Bay",
+    "address": "9 Lan Fong Road, Lan Fong Rd, Causeway Bay, Hong Kong Island, Hong Kong",
+    "lat": 22.2789012103494,
+    "lng": 114.18409340927084,
+    "foods": [
+      {
+        "cat": "Italian",
+        "rating": 87.5,
+        "video": "https://www.instagram.com/p/DNp9qvvRwkr/",
+        "series": "gweilo-grub",
+        "ep": 44
+      }
+    ]
+  },
+  {
     "id": "chicano",
     "name": "Chicano",
     "country": "Hong Kong",
