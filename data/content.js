@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "uncle-padak",
+    "name": "Uncle Padak",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Sheung Wan",
+    "address": "59 High St, Sheung Wan, Hong Kong Island, Hong Kong",
+    "lat": 22.285497204051406,
+    "lng": 114.1419535154253,
+    "foods": [
+      {
+        "cat": "Korean",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DNFwPQMu0ga/",
+        "series": "gweilo-grub",
+        "ep": 37
+      }
+    ]
+  },
+  {
     "id": "elephant-grounds",
     "name": "Elephant Grounds",
     "country": "Hong Kong",
