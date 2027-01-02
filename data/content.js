@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "war-rooms-by-top-blade",
+    "name": "War Rooms by Top Blade",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "LG/F, 11 Stanley St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.282485271608458,
+    "lng": 114.15578200927095,
+    "foods": [
+      {
+        "cat": "Steakhouse",
+        "rating": 90,
+        "video": "https://www.instagram.com/p/DOXHDM9gScn/",
+        "series": "gweilo-grub",
+        "ep": 49
+      }
+    ]
+  },
+  {
     "id": "the-red-cuisine",
     "name": "The Red Cuisine",
     "country": "Hong Kong",
