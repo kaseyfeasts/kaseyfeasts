@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "sunset-pier",
+    "name": "Sunset Pier",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "Hong Kong, Hong Kong Island, Central, 中環3號碼頭花園平台",
+    "lat": 22.288519306380934,
+    "lng": 114.15755452461121,
+    "foods": [
+      {
+        "cat": "Thai",
+        "rating": 75,
+        "video": "https://www.instagram.com/p/DNaWm6ENphS/",
+        "series": "gweilo-grub",
+        "ep": 41
+      }
+    ]
+  },
+  {
     "id": "papa-gomes",
     "name": "Papa Gomes",
     "country": "Hong Kong",
