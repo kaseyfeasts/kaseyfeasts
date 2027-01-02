@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "ramuchan",
+    "name": "Ramuchan (大衆ジンギスカン酒場 ラムちゃん 有楽町店)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "3 Chome-6-15 Marunouchi, Chiyoda City, Tokyo 100-0005, Japan",
+    "lat": 35.675997652557704,
+    "lng": 139.76413392235773,
+    "foods": [
+      {
+        "cat": "Yakiniku",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DPtH5lmDYnd/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "horai",
     "name": "Horai (おそば宝来)",
     "country": "Japan",
