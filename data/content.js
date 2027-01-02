@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "gindaco-takoyaki",
+    "name": "Gindaco Takoyaki (築地銀だこ 築地本店)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒104-0045 Tokyo, Chuo City, Tsukiji, 4 Chome−7−5 1F",
+    "lat": 35.666928599375034,
+    "lng": 139.77011455397823,
+    "foods": [
+      {
+        "cat": "Takoyaki",
+        "rating": 70,
+        "video": "https://www.instagram.com/p/DPoFPJcEUeD/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "narutotaiyaki-honpo-gion-shijo",
     "name": "Narutotaiyaki Honpo Gion Shijo (鳴門鯛焼本舗 祇園四条店)",
     "country": "Japan",
