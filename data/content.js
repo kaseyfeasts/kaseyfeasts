@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "fuku-cafe",
+    "name": "Fuku Cafe (福カフェ)",
+    "country": "Japan",
+    "ne": false,
+    "state": "NA",
+    "city": "Tokyo",
+    "address": "Japan, 〒111-0031 Tokyo, Taito City, Senzoku, 3 Chome−23−10 野村ビル 1F",
+    "lat": 35.73461967468983,
+    "lng": 139.79806954631835,
+    "foods": [
+      {
+        "cat": "Cafe",
+        "rating": 67.5,
+        "video": "https://www.instagram.com/p/DPTe2vJESye/",
+        "series": "",
+        "ep": null
+      }
+    ]
+  },
+  {
     "id": "waguri-senmon-saori",
     "name": "Waguri Senmon Saori",
     "country": "Japan",
