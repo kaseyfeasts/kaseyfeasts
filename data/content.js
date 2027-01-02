@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "chicano",
+    "name": "Chicano",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Central",
+    "address": "15 Gough St, Central, Hong Kong Island, Hong Kong",
+    "lat": 22.284437913049683,
+    "lng": 114.15262549577545,
+    "foods": [
+      {
+        "cat": "Mexican",
+        "rating": 82.5,
+        "video": "https://www.instagram.com/p/DNk9xlCR3nv/",
+        "series": "gweilo-grub",
+        "ep": 43
+      }
+    ]
+  },
+  {
     "id": "soft-thunder-bakery-cafe",
     "name": "Soft Thunder Bakery Cafe",
     "country": "Hong Kong",
