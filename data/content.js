@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "c-dessert",
+    "name": "C Dessert",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Wan Chai",
+    "address": "Shop 1D, G/F, Newman House, 35-45 Johnston Rd, Wan Chai, Hong Kong Island, Hong Kong",
+    "lat": 22.2771609529994,
+    "lng": 114.17084036509625,
+    "foods": [
+      {
+        "cat": "Cantonese Dessert Shop",
+        "rating": 90,
+        "video": "https://www.instagram.com/p/DOaudlEiSxK/",
+        "series": "gweilo-grub",
+        "ep": 50
+      }
+    ]
+  },
+  {
     "id": "war-rooms-by-top-blade",
     "name": "War Rooms by Top Blade",
     "country": "Hong Kong",
