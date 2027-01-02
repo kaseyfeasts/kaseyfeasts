@@ -580,6 +580,12 @@ const SPOTS = [
         "series": "gweilo-grub",
         "ep": 18
       }
+    ],
+    "videos": [
+      {
+        "video": "https://www.instagram.com/p/DODoaazkdNU/",
+        "label": "Andrew Yang Collaboration"
+      }
     ]
   },
   {
