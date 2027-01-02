@@ -1,6 +1,26 @@
 // Restaurant data managed by Kasey Feasts Admin.
 const SPOTS = [
   {
+    "id": "sister-wah",
+    "name": "Sister Wah",
+    "country": "Hong Kong",
+    "ne": false,
+    "state": "Hong Kong Island",
+    "city": "Causeway Bay",
+    "address": "13 Electric Rd, Causeway Bay, Hong Kong Island, Hong Kong",
+    "lat": 22.28336800432026,
+    "lng": 114.19148482276596,
+    "foods": [
+      {
+        "cat": "Noodle Shop (Chinese)",
+        "rating": 92.5,
+        "video": "https://www.instagram.com/p/DNNelHGujOx/",
+        "series": "gweilo-grub",
+        "ep": 39
+      }
+    ]
+  },
+  {
     "id": "uncle-padak",
     "name": "Uncle Padak",
     "country": "Hong Kong",
